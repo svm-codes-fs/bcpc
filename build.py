@@ -262,6 +262,7 @@ def shell(rel, cur_path, title, description, main, scripts=''):
 <meta name="description" content="{esc(description)}">
 <meta name="theme-color" content="#0B3B38">
 <meta name="robots" content="noindex, nofollow">
+<meta name="author" content="Shivam Raj">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -361,9 +362,19 @@ def shell(rel, cur_path, title, description, main, scripts=''):
         </ul>
       </div>
     </div>
+    <div class="credit">
+      <span class="credit-mark" aria-hidden="true">SR</span>
+      <div class="credit-body">
+        <p class="credit-kicker">Website redesigned &amp; developed by</p>
+        <p class="credit-name">Shivam Raj</p>
+        <p class="credit-meta">{icon("i-cap")}<span>B.E. Computer Engineering, 3rd Year · Thapar Institute of Engineering and Technology</span></p>
+        <p class="credit-meta">{icon("i-building")}<span>Alumnus, Computer Engineering Department, Bajaj Chandrapur Polytechnic · Batch of 2025</span></p>
+      </div>
+      <a class="credit-btn" href="mailto:sraj.coe@gmail.com">{icon("i-mail")}sraj.coe@gmail.com</a>
+    </div>
     <div class="f-bot">
       <span>Copyright 2016 All Right Reserved By Bajaj Polytechnic Chandrapur</span>
-      <span>Attrait Solutions</span>
+      <span>Original website by Attrait Solutions</span>
     </div>
   </div>
 </footer>

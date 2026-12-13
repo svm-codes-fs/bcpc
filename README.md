@@ -52,4 +52,6 @@ Then open http://localhost:5173.
 
 ## Credits
 
+Redesigned and developed by **Shivam Raj** — B.E. Computer Engineering (3rd year), Thapar Institute of Engineering and Technology; alumnus of the Computer Engineering Department, Bajaj Chandrapur Polytechnic (batch of 2025). Contact: sraj.coe@gmail.com
+
 Content and photos belong to Bajaj Chandrapur Polytechnic, Chandrapur (Sarvodaya Mahila Mandal). Fonts: Outfit and Work Sans (Google Fonts).
