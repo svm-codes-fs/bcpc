@@ -1,0 +1,189 @@
+=== /about-us/ | About Us
+<p><img src="@U/2016/02/banner-a.jpg"></p>
+<p>Bajaj Chandrapur Polytechnic Chandrapur is the flagship institute of Sarvodaya Mahila Mandal (SMM). It is the first premier Institution in Chandrapur &amp; Gadchiroli region, which has coveted status of excellence in Technical Education. Since its inception in the year 1985, it has continuously and successfully nurtured young Engineering professionals. Affiliated to Maharashtra State Board of Technical Education (MSBTE), conduct courses approved by the All India Council for Technical Education (AICTE), New Delhi and recognized by Govt. of Maharashtra. It fulfils all the norms and standards set by the AICTE as well as the Maharashtra State Board of Technical Education.</p>
+<p>At BCPC we cater the dreams of students desirous of pursuing technical education. It provides the best infrastructure facilities matched by an equally competent teaching faculty and a right academic ambience to make learning a delight full experience. To ensure quality education, the management is committed to render quality technical education &amp; is striving continually to improve its effectiveness by taking relevant measures.</p>
+<p>To improve the effectiveness of technical education we have good Industry Institute Interaction for the training and placement, Industrial Visits, Guest Lectures &amp; technical seminars and Entrepreneurship Development Cell. Keeping in mind our vision that our institute will be a centre of excellence in Technical Education, our hard working Team of Faculties keep themselves updated with the fast changing technical knowledge and encourage students in the Sports and other Hobby areas. We have excellent laboratories, Library with over 10000 books and sports facilities for the overall development of our students.</p>
+<p>We believe in nurturing the potential of the students, giving them exposure to the latest developments and enabling them to become competent and quality conscious engineers, the world class infrastructure and environment in the institutes reflects the meticulous care taken in maintaining high academicians. With the arrival of multinational enterprises in developing countries, the skilled manpower requirements in the organized industrial sector are being redefined. More stringent standards in technical education and training are being evolved. As a result a new breed of engineering professionals as per the international norms will be the immediate need in coming years.</p>
+=== /about-us/message-from-president/ | Message From President
+<p><img src="@U/2024/09/Smt.-Neel-C.-Bajaj.jpg"> Welcome to Bajaj Chandrapur Polytechnic College, established in 1985, inspired by the visionary leader Smt. Yashodhara Bajaj.</p>
+<p>For over three decades, our institution has empowered thousands of alumni to shape their futures and make a lasting impact. We take pride in their achievements and continue to strive for excellence.</p>
+<p><strong>Our commitment remains unwavering</strong>:</p>
+<p>– To nurture globally competitive engineers<br> – To foster creativity, and critical thinking<br> – To provide a comprehensive education, blending theory and practice<br> – To cultivate responsible, ethical, and socially conscious professionals</p>
+<p><strong>As we move forward, we remain dedicated to:</strong></p>
+<p>– Enhancing our academic programs and infrastructure<br> – Encouraging innovation, and entrepreneurship<br> – Strengthening industry connections and placements<br> – Supporting our students’ holistic development</p>
+<p>Inspired by our founder’s legacy, we aim to continue producing talented engineers who make a difference worldwide.</p>
+<p>Thank you for choosing Bajaj Chandrapur Polytechnic College. Together, let’s shape a brighter future.</p>
+=== /about-us/message-from-ceo/ | Message From Director
+<p><img src="@U/2024/09/Mr.-Bharat-Bajaj-e1770894890293.jpg">As we celebrate the milestone of Bajaj Chandrapur Polytechnic College, established in 1985, we reflect on our journey of excellence in education. With over three decades of experience, we’ve successfully handled a diverse range of technical and non-technical courses, fostering growth.</p>
+<p><strong>Our institution has embraced cutting-edge initiatives, including</strong>:</p>
+<p>– E-Newsletter by students, promoting creative expression<br> – Technominds, nurturing innovative thinking<br> – Other extra curricular programs, sharpening skills and knowledge</p>
+<p>As we move forward, our goal remains the same – to empower the next generation of engineers and professionals who can make a significant impact worldwide.</p>
+<p><strong>These efforts have empowered thousands of alumni to shape their futures and make a global impact. We remain committed to</strong>:</p>
+<p>– High-quality technical education.<br> – Cultivating talented engineers and professionals<br> – Providing globally accepted education<br> – Fostering a culture of innovation and excellence<br> – Adapt and innovate, ensuring our students are equipped to meet the evolving demands of the industry</p>
+<p>Thank you for being an integral part of our legacy. Together, let’s make a difference.</p>
+=== /about-us/principals-message/ | Principal’s Message
+<p><img src="@U/2025/08/princpal.jpg">Education enables a person to face new challenges, achieve progress and lead a successful life. We, therefore, at Bajaj Chandrapur Polytechnic Chandrapur, would like to encourage all students to thrive for the best to make them knowledgeable in their relevant branches of Diploma in engineering with high self esteem and discipline. The departments and Classrooms are aesthetically designed in modern building blocks to ensure high degree efficiency in the teaching / learning process and the entire environment is conducive and ideally suited for any kind of academic activity. All the departments are headed by experienced and knowledgeable teaching faculty. The laboratories are well-equipped and continuously updated to meet the changing requirements in the syllabus stipulated by MSBTE. Excellent infrastructure by way of Medical facilities, Transport, Wi-Fi Internet facilities, Sports facilities and Cafeteria are available in the College campus. Besides academics, students are also encouraged to take part in extracurricular and co-curricular activities and many of our students have brought laurels to the Institution. We are in constant touch with parents and keep informing the performance of their wards through correspondence and dialogues. The placement of young energetic budding engineers is of prime importance to all of us. A systematic development in soft skills and overall confidence building through weekly programs is unique of our institute. Besides technical competence, we imbibe moral values which are equally important to make them better citizens besides honing their technical skills. I feel greatly privileged to invite students, recruiters, and business firms to our campus and experience the different with new breed of budding engineers of tomorrow.</p>
+=== /vice-principal-message/ | Vice Principal Message
+<p><img src="@U/2024/09/Mr.-Dinesh-Chaudhari.jpg">Welcome to our college Bajaj Chandrapur Polytechnic Chandrapur, where academic excellence, dedicated teachers, and consistent student attendance are celebrated. As the Vice Principal, I am honoured to address our vibrant community of learners and educators. Our institution is committed to providing a nurturing environment that fosters growth, knowledge acquisition, and skill development. Our esteemed faculty members are passionate about imparting quality education and inspiring students to reach their full potential.</p>
+<p>We place great importance on regular attendance, recognizing its vital role in achieving educational success. Together, let us embrace this platform to explore our educational endeavours and embark on a remarkable journey of learning and personal growth.</p>
+<p>We believe that we have many more miles to go towards achieving stiff targets of academic excellence before we stop.the college’s values, the importance of education, and how the college aims to develop its students:</p>
+<p><strong>Importance of education</strong>: Education is a necessity in modern society, and students play a vital role in India’s development.</p>
+<p><strong>Student development</strong>: The college aims to develop students holistically, not just academically.</p>
+<p><strong>Student values</strong>: The college aims to impart moral and humanitarian values to students.</p>
+<p><strong>Student participation</strong>: The college encourages students to participate in sports, cultural, and social activities.</p>
+<p><strong>Faculty</strong>: The college’s faculty members are passionate about teaching and are updated with the latest technologies.</p>
+<p><strong>Infrastructure</strong>: The college provides good infrastructure to support students.</p>
+<p><strong>Staff</strong>: The college’s staff are equipped to guide students in all fields of study.</p>
+<p><strong>Attendance</strong>: The college places great importance on regular attendance.</p>
+<p><strong>Teamwork</strong>: The college believes in teamwork.</p>
+<p><strong>Discipline</strong>: The college emphasizes the importance of discipline.</p>
+<p><strong>Duty</strong>: The college emphasizes the importance of duty.</p>
+<p><strong>Character</strong>: The college emphasizes the importance of good moral character.</p>
+=== /governance/board-of-management/ | Board Of Management
+<h2><a href="@U/2024/01/BCPC_GB_Constitution-policy.pdf">Governing Body Constitution Policy</a></h2>
+<h3><img src="@U/2024/09/image.png"></h3>
+<table><thead><tr><th>SR.NO</th><th>NAME OF THE MEMBER</th><th>DESIGNATION</th></tr></thead><tbody>
+<tr><td>1.</td><td>Hon.Mrs. Neel Bajaj</td><td>Chairman</td></tr>
+<tr><td>2.</td><td>Mrs Mamta Bajaj</td><td>Member</td></tr>
+<tr><td>3.</td><td>Mr. Bharat Bajaj</td><td>Member</td></tr>
+<tr><td>4.</td><td>Mr. Madhusudhan Roongta</td><td>Member</td></tr>
+<tr><td>5.</td><td>Mr. Jugal Kishore Somani</td><td>Member</td></tr>
+<tr><td>6.</td><td>Nominee DTE</td><td>Member</td></tr>
+<tr><td>7.</td><td>Nominee MSBTE</td><td>Member</td></tr>
+<tr><td>8.</td><td>Mr Meghnad Jani</td><td>Member</td></tr>
+<tr><td>9.</td><td>Mr Vijay Koyal</td><td>Member Secretary</td></tr>
+<tr><td>11.</td><td>Mrs. Swati Chowdhary</td><td>Member</td></tr>
+</tbody></table>
+=== /governance/administrative-staff/ | Administrative Staff
+<table><thead><tr><th>SR.NO</th><th>NAME</th><th>DESIGNATION</th></tr></thead><tbody>
+<tr><td>1.</td><td>Mr. Deepak Vyas</td><td>Registrar</td></tr>
+<tr><td>2.</td><td>Mrs. Ranjana Watekar</td><td>Typist</td></tr>
+<tr><td>3.</td><td>Mr. Rahul Akkewar</td><td>Clerk</td></tr>
+<tr><td>4.</td><td>Mr. Raju Virutkar</td><td>Clerk</td></tr>
+<tr><td>5.</td><td>Mr.Manish Saxena</td><td>Clerk</td></tr>
+<tr><td>6.</td><td>Mr.Rahul Bode</td><td>Clekr</td></tr>
+<tr><td>7.</td><td>Mr.Ghanshyam Buradkar</td><td>Clerk</td></tr>
+<tr><td>8.</td><td>Mr. Rakesh Vyas</td><td>Accounts Clerk</td></tr>
+</tbody></table>
+=== /governance/committees/ | Committees
+<h3><strong>Institution Curriculum Implementation Unit</strong> (ICIU)</h3>
+<p>Institution Curriculum Implementation Unit (ICIU) is constituted in the institute. This unit is responsible for institutional planning, monitoring and curriculum implementation and also to maintain the records. For effective implementation of curriculum during academic year 2022-23 the following committee is constituted.</p>
+<table><thead><tr><th>SR.NO</th><th>NAME OF STAFF</th><th>COMMITTEE DESIGNATION</th><th>POSITION</th></tr></thead><tbody>
+<tr><td>1.</td><td>Dr. Manoj Baseshankar</td><td>Chairman</td><td>Principal</td></tr>
+<tr><td>2.</td><td>Mrs Priyanka Singh</td><td>Member</td><td>HOD CO</td></tr>
+<tr><td>3.</td><td>Mr. Gaurav Mitkar</td><td>Member</td><td>HOD EE</td></tr>
+<tr><td>4.</td><td>Ms. Arati Arewar</td><td>Member</td><td>HOD ME</td></tr>
+<tr><td>5.</td><td>Ms. Minal Bhirewar</td><td>Member</td><td>HOD EJ</td></tr>
+<tr><td>6.</td><td>Ms. Bhagyashree Hage</td><td>Member</td><td>HOD CE</td></tr>
+<tr><td>7.</td><td>Dr. Pritam Paul</td><td>Member</td><td>HOD MS</td></tr>
+<tr><td>8.</td><td>Mr. V.S. Koyal</td><td>Member</td><td>Teaching Staff</td></tr>
+<tr><td>9.</td><td>Mr. Dinesh Choudhari</td><td>Member</td><td>Teachin Staff</td></tr>
+<tr><td>10.</td><td>Mr. Kapil Zade</td><td>Member</td><td>Academic Coordinator</td></tr>
+<tr><td>11.</td><td>Mr. Abhinav Borkar</td><td>Member</td><td>Student’s Representative</td></tr>
+<tr><td>12.</td><td>Ms. Minaz Sheikh</td><td>Member</td><td>Student’s Representative</td></tr>
+<tr><td>13.</td><td>Mrs. Mohini Tohgaonkar</td><td>Member</td><td>Parent’s Representative</td></tr>
+<tr><td>13.</td><td>Mr. Pankaj Chimalwar</td><td>Member</td><td>Parent’s Representative</td></tr>
+<tr><td>13.</td><td>Mr. Bandu Sonule</td><td>Member</td><td>Parent’s Representative</td></tr>
+</tbody></table>
+<h3><strong>Functions and Responsibilities of ICIU:</strong></h3>
+<p>• Study curriculum development process and prepare curriculum implementation plan at institute level.<br> • Plan for academic calendar of the institute taking into consideration the calendar from Plan<br> • Guide the departments regarding the philosophy of curriculum design and its implementation.<br> • Ensure uniform implementation of MSBTE norms for student assessment<br> • Analyze the reports of internal and external monitoring committees and take remedial actions Maintain the records of all activities in the prescribed formats</p>
+<h3>STAFF &amp; STUDENTS GRIEVANCE REDRESSAL COMMITTEE</h3>
+<table><thead><tr><th>SR.NO</th><th>COMMITTEE MEMBERS</th><th>DESIGNATION</th></tr></thead><tbody>
+<tr><td>1.</td><td>Dr. Manoj Baseshankar</td><td>Chairman</td></tr>
+<tr><td>2.</td><td>Mrs. P.M. Singh</td><td>Secretary</td></tr>
+<tr><td>3.</td><td>Mr. Pritam Paul</td><td>Jt. Secretary</td></tr>
+<tr><td>4.</td><td>Ms. Aarti Aarewar</td><td>Member</td></tr>
+<tr><td>5.</td><td>Mr. Gaurav Mitkar</td><td>Member</td></tr>
+<tr><td>6.</td><td>Ms. Bhagyashree Hage</td><td>Member</td></tr>
+<tr><td>7.</td><td>Ms. Minal Bhirewar</td><td>Member</td></tr>
+</tbody></table>
+<h3>Functions &amp; Responsibilities</h3>
+<p>• Formation of the committee for betterment of the students &amp; staff.<br> • Opportunity is given for the complaints to present their points of view and their problems.<br> • From the discussions and the facts presented, decisions will be taken to solve the problems.<br> • In case of necessity, the issue will be referred to the Principal and Management for their decision.<br> • Suitable corrective measures will be taken in the best interests of the students and the faculty based on the instructions of the Principal and the Management.</p>
+<h3>ANTI RAGGING COMMITTEE</h3>
+<table><thead><tr><th>SR.NO</th><th>COMMITTEE MEMBERS</th><th>DESIGNATION</th></tr></thead><tbody>
+<tr><td>1.</td><td>Dr. Manoj Baseshankar</td><td>Chairman</td></tr>
+<tr><td>2.</td><td>Ms. Arati Arewar</td><td>Member Secretary</td></tr>
+<tr><td>3.</td><td>Mrs. Priyanka Singh</td><td>Joint Secretary</td></tr>
+<tr><td>4.</td><td>Ms. Minal Bhirewar</td><td>Member</td></tr>
+<tr><td>5.</td><td>Mr. Pritam Paul</td><td>Member</td></tr>
+<tr><td>6.</td><td>Mr. Gaurav Mitkar</td><td>Member</td></tr>
+<tr><td>7.</td><td>Mrs. D.S.R. Murthy</td><td>Member</td></tr>
+</tbody></table>
+<h3>Functions &amp; Responsibilities</h3>
+<p>• Appraising the students about the content of the anti-ragging act and advising them to refrain from ragging.<br> • Making frequent visits in the campus to prevent any act of ragging.<br> • Explaining the students about the severe punishments and the consequences likely to be imposed as per the act.<br> • Display boards, charts and banners depicting the seriousness of actions to be taken in case of any ragging incident.<br> • Constituting flying-squads to keep track to eradicate/minimize the ragging menace.<br> • Anti-ragging undertakings of parents and students are filled.</p>
+<h3>Women’s Development &amp; Grievance Cell Committee</h3>
+<table><thead><tr><th>SR.NO</th><th>COMMITTEE MEMBERS</th><th>DESIGNATION</th></tr></thead><tbody>
+<tr><td>1.</td><td>Mrs.Mamta Bajaj</td><td>Chairman</td></tr>
+<tr><td>2.</td><td>Mrs. Minal Bhirewar</td><td>Secretary</td></tr>
+<tr><td>3.</td><td>Dr. Rutuja Mundhada</td><td>Social Worker</td></tr>
+<tr><td>4.</td><td>Dr. Prerna Kolte</td><td>Member</td></tr>
+<tr><td>5.</td><td>Ms. Anuradha Dhok</td><td>Member</td></tr>
+<tr><td>6.</td><td>Mr. Varsha Bajaj</td><td>Member</td></tr>
+<tr><td>.7</td><td>Mrs. Seema Nagrale</td><td>Member</td></tr>
+<tr><td>.8</td><td>Mr. Vijay Koyal</td><td>Member</td></tr>
+</tbody></table>
+<h3>Functions &amp; Responsibilities</h3>
+<p>• Appraising the staff &amp; students about the content of the woman welfare.<br> • Spreading awareness about Women related Laws &amp; Acts for protection &amp; safety.<br> • Spreading awareness about Women’s safety, hygiene &amp; health.<br> • To hear women’s grievances, counsel &amp; try to resolve related issues.<br> • Conduct meeting twice in the year.</p>
+<h3>SC/ST Committee</h3>
+<table><thead><tr><th>SR.NO</th><th>COMMITTEE MEMBERS</th><th>DESIGNATION</th></tr></thead><tbody>
+<tr><td>1.</td><td>Dr. Manoj Baseshankar</td><td>Chairman</td></tr>
+<tr><td>2.</td><td>Mr. Gaurav Mitkar</td><td>Member Secretary</td></tr>
+<tr><td>3.</td><td>Mrs. Priyanka Singh</td><td>Member</td></tr>
+<tr><td>4.</td><td>Ms. Minal Bhirewar</td><td>Member</td></tr>
+<tr><td>5.</td><td>Mr. Pritam Paul</td><td>Member</td></tr>
+<tr><td>6.</td><td>Ms. Arati Arewar</td><td>Member</td></tr>
+<tr><td>7.</td><td>Ms. Bhagyashree Hage</td><td>Member</td></tr>
+</tbody></table>
+<h3>Functions &amp; Responsibilities</h3>
+<p>• Affected individual should fill the Grievance form.<br> • Affected individual should fill the Grievance form.<br> • Identify the nature of atrocity.<br> • Place of incidence.<br> • Five witnesses needed as per law.<br> • Meeting with the affected individual and the witnesses.<br> • Discussing the atrocity nature with the outside college committee members.<br> • Form an Enquiry Committee and submit the report to the Principal.<br> • If grave untouchability incidence is noticed, then committee approaches the police and files FIR as per provision under section 3 to 7 of the protection of Civil Act, 1995.<br> • FIR must contain correct Sections and Sub Sections under the appropriate Act which are applied. Any attempt of minimizing the gravity of these offences shall be treated as “Willful negligence of duty”.<br> • Any complaint of atrocity on SC/ST by forcing them to eat any inedible substance, causing insult or annoyance will be given the punishment under section 3(1).<br> • The cases of atrocities on SCs/STs by non SCs and STs should be registered under the provisions of the SCs/STs (POA) Act, 1989 only, while the cases of enforcing any disability on account of preaching and practicing untouchability should be booked under the provisions of PCR Act.<br> • Atrocity against the bogus caste certificate shall be booked u/s 420 IPC.<br> • If any offence under sec. 3 of SC/ST (POA) Act is committed by a public servant, then he is liable to be prosecuted u/s 3(2) (VII).<br> • If the problem is solved at the college level by incurring punishments and implementing suggestions for non occurrence in future.<br> • If the problem is not solved at the college level, then it is forwarded to the police station.</p>
+=== /governance/mandatory-disclosure/ | Mandatory Disclosure
+<p><img src="@U/2018/07/334677a390eb6cb3d86546dd26c22f7b-0.jpg"> <img src="@U/2018/07/334677a390eb6cb3d86546dd26c22f7b-1.jpg"> <img src="@U/2018/07/334677a390eb6cb3d86546dd26c22f7b-2.jpg"> <img src="@U/2018/07/334677a390eb6cb3d86546dd26c22f7b-3.jpg"> <img src="@U/2018/07/334677a390eb6cb3d86546dd26c22f7b-4.jpg"> <img src="@U/2018/07/334677a390eb6cb3d86546dd26c22f7b-5.jpg"></p>
+=== /bajaj-chandrapur-polytechnic-policies/ | Bajaj Polytechnic Policies
+<ul><li><a href="@U/2024/09/BCPC-SRCC.pdf">SRCC Policy</a></li><li><a href="@U/2024/09/BCPC-Library-Policy.pdf">Library Policy</a></li><li><a href="@U/2024/01/BCPC_Maintenance-Policy.pdf">Maintenance Policy</a></li><li><a href="@U/2024/01/BCPC_Mentoring_Policy.pdf">Mentoring Policy</a></li><li><a href="@U/2024/01/BCPC_Procurement-policy.pdf">Procurement Policy</a></li></ul>
+=== /aicte-approval-letters/ | AICTE Approval Letters
+<ul><li><a href="@U/2017/03/AICTE-APPROVAL-LETTERS.pdf">AICTE APPROVAL LETTERS</a></li></ul>
+=== /departments/civil-engineering/ | Civil Engineering
+<p><img src="@U/2026/08/WhatsApp-Image-2026-08-05-at-15.34.44-e1786091945130.jpeg">Civil engineering is a professional engineering discipline focused on the design, construction, and maintenance of the physical and naturally built environment. This includes vital public infrastructure such as roads, bridges, canals, dams, airports, sewage systems, pipelines, building structures, and railways. Bajaj Chandrapur Polytechnic, located in Chandrapur, stands as the first institution in the Chandrapur and Gadchiroli districts to offer technical education at the diploma level in civil engineering. Since its establishment in 1985, the institution has been committed to providing quality education to students from this traditionally underdeveloped area. The impact of this education is evident in the success of our civil engineering graduates, who have secured top positions in both government and non-government organizations. These include prestigious institutions such as the Public Works Department (PWD), Irrigation Department, Railways, Zilla Parishad (ZP), Central Public Works Department (CPWD), Western Coalfields Limited (WCL), Coal India, Oil and Natural Gas Corporation (ONGC), and Steel Authority of India Limited (SAIL), among others. This record of success highlights the institution’s dedication to nurturing skilled professionals who contribute significantly to the development of our infrastructure and society.</p>
+<h2>Vision</h2>
+<p>To Enlighten The Nation Through The Brilliant Cultured Civil Technocrats Aiming Global Vision</p>
+<h2>Mission</h2>
+<ul><li>To Enhance The Quality Of Technical Education in Civil Engineering</li><li>To Equip Students With Technical Skill Related to Civil Engineering For Global Acceptance</li><li>To Develop Cultured Technical Manpower in Civil Engineering For Empowering The Nation</li></ul>
+=== /departments/mechanical-engineering/ | Mechanical Engineering
+<p><img src="@U/2024/09/Mr.-L.-S.-Maddiwar.jpg" alt="Mr.L.S.Maddiwar, HOD ME Dept.">The Department of Mechanical Engineering was established in 1990, this field is perfect for individuals who derive satisfaction from working with machinery, crafting innovative systems, and mastering the art of problem-solving across various industries. A diploma in mechanical engineering in India offers a wealth of job opportunities in diverse sectors, including manufacturing, automotive, aerospace, and energy. Mechanical engineers, with their critical roles in researching, designing, developing, testing and maintaining mechanical systems and equipment, are highly sought-after professionals. Prominent companies such as Tata Motors, Mahindra &amp; Mahindra, Maruti Suzuki, Ashok Leyland, Siemens, Bosch, Tata Steel, Reliance Industries, Adani Group, Hindustan Aeronautics Limited, Indian Oil Corporation, Bharat Petroleum, Hindustan Unilever, and many more eagerly recruit diploma holders from this program. For those aspiring to secure government positions, opportunities are available in sectors such as railways, defence, Power Plant, WCL and public utilities, further enhancing the career prospects for diploma holders.</p>
+<h2>Vision</h2>
+<p>To Enlighten The Nation Through The Brilliant Cultured Mechanical Technocrats Aiming Global Vision</p>
+<h2>Mission</h2>
+<ul><li>To Enhance The Quality Of Technical Education in Mechanical Engineering</li><li>To Equip Students With Technical Skill Related to Mechanical Engineering For Global Acceptance</li><li>To Develop Cultured Technical Manpower in Mechanical Engineering For Empowering The Nation</li></ul>
+=== /departments/computer-engineering-information-technology/ | Computer Engineering
+<p><img src="@U/2024/09/Mrs.-Priyanka-Singh.jpg">The Computer Engineering Department at Bajaj Chandrapur Polytechnic, established in 1998, is known for its top-notch facilities, including an ultra-modern, air-conditioned computer center equipped with cutting-edge technology. The department employs modern teaching methods to ensure that students receive a high-quality education in computer engineering, a field focused on designing and developing hardware and software systems, including microprocessors, circuit boards, and software applications. The department prides itself on a 100% success rate in Higher Education &amp; Job placements, with graduates securing positions in government roles and top companies like IBM, TCS, WIPRO, L &amp; T Technology, Persistent, and many others. Furthermore, many alumni have gone on to work in various countries around the world, demonstrating the global reach and impact of the program.</p>
+<h2>Vision</h2>
+<p>To Enlighten The Nation Through The Brilliant Cultured Computer Technocrats Aiming Global Vision</p>
+<h2>Mission</h2>
+<ul><li>To Enhance The Quality Of Technical Education in Computer Engineering</li><li>To Equip Students With Technical Skill Related to Computer Engineering For Global Acceptance</li><li>To Develop Cultured Technical Manpower in Computer Engineering For Empowering The Nation</li></ul>
+=== /departments/mining-mine-surveying/ | Mining &amp; Mine Surveying
+<p><img src="@U/2025/12/PAULSIR.jpg">Mining and Mine Surveying is specialized branch of Engineering discipline that involves excavation and processing of minerals of different metals likes Iron, Copper, Aluminium, Gold, Silver, Manganese including Non-Metals like coal and Petroleum from the interior of the earth. Since the beginning of the Bajaj Chandrapur Polytechcnic the Mining Engineering branch is providing technical education to the students of Chandrapur and Gadchiroli like backward district. The remarkable thing is that 100% of the mining diploma holders from this institution got jobs at various positions in different companies of coal India like WCL, SECL, BCCL, CCL etc. Apart from coal India students of Bajaj Polytechnic are holding the different posts in ONGC, GSI, MECL, MOIL, NMD, SCCL, KGF, IBM etc.</p>
+<h2>Vision</h2>
+<p>To Enlighten The Nation Through The Brilliant Cultured Mining Technocrats Aiming Global Vision</p>
+<h2>Mission</h2>
+<ul><li>To Enhance The Quality Of Technical Education in Mining Engineering</li><li>To Equip Students With Technical Skill Related to Mining Engineering For Global Acceptance</li><li>To Develop Cultured Technical Manpower in Mining Engineering For Empowering The Nation</li></ul>
+=== /departments/electrical-engineering/ | Electrical Engineering
+<p><img src="@U/2024/09/Mr.-Gaurav-Mitkar.jpg">Electrical is the mother branch of Engineering field. The Electrical Engineering department was established in 2008. Electrical Engineering is a specialized branch in which technical knowledge regarding Generation, Transmission and Distribution of Electricity, Production of various motors and wiring are prominently included. The Department has complete well equipped laboratories like AC Machine Lab DC Machine Lab Switch Gear and Protection Lab to enhance the practical knowledge of students for complete technical knowledge our excellent lecturer Mr.G.D.Mitkar, HOD EE Dept. give support in the path of progress of students. Our department is honored for the great achievement brought by the meritious students in MSBTE.</p>
+<h2>Vision</h2>
+<p>To Enlighten The Nation Through The Brilliant Cultured Electrical Technocrats Aiming Global Vision</p>
+<h2>Mission</h2>
+<ul><li>To Enhance The Quality Of Technical Education in Electrical Engineering</li><li>To Equip Students With Technical Skill Related to Electrical Engineering For Global Acceptance</li><li>To Develop Cultured Technical Manpower in Electrical Engineering For Empowering The Nation</li></ul>
+=== /departments/industrial-electronics/ | Electronics &amp; Telecommunication
+<p><img src="@U/2026/08/WhatsApp-Image-2026-08-19-at-15.23.51.jpeg" alt="Mrs.S.S.Choudhary, HOD EJ Dept.">Electronics and Telecommunication Engineering was established in 1985 era. For the development of students Industrial Electronics Branch is converted to electronics &amp; tele communication in 2018. Electronics engineer is responsible for designing and overseeing the installation of Telecommunication equipment, faculties and microwave transmission system. In electronics &amp; telecommunication one can pursue various career options such as Academics, research, robotics, Industry, satellite, AI, IT and transmission etc. The role of electronics &amp; telecommunication Engineer is from the toy industry to consumer Electronics form household articles to satellite communication. The department has well-equipped laboratories with well-qualified staff.</p>
+<h2>Vision</h2>
+<p>To Enlighten The Nation Through The Brilliant Cultured Electronics Technocrats Aiming Global Vision</p>
+<h2>Mission</h2>
+<ul><li>To Enhance The Quality Of Technical Education in Electronics Engineering</li><li>To Equip Students With Technical Skill Related to Electronics Engineering For Global Acceptance</li><li>To Develop Cultured Technical Manpower in Electronics Engineering For Empowering The Nation</li></ul>
+=== /departments/science-humanities/ | Science &amp; Humanities
+<p><img src="@U/2024/09/Mr.-Prabhakar-Malkhede.jpg" alt="Mr.P.R.Malkhede, Incharge Sci. Dept.">Science and Humanities the foundation part of the technological development is significant to all the engineering disciplines. Since the time unknown, the science has been practiced and used to develop many tools of human comfort. With the advent of modern, interdisciplinary aspects of technologies, the role of science stands tall in the research and development. Composed of the disciplines of Physics and Chemistry, the scientific aptitude is meant for the deployment of the methodologies in the students that are fundamental to the advances of the new world. Generally all that means has matter or energy or both and the laws, hypotheses and concepts related to them are what the science deals with. Physics broadly polishes the energy related aspects while chemistry discusses the relations of matter.</p>
+<p>Extensions of technological subjects such as aeronautics and instrumentation have their roots deep in the physics. Domains like dyes, polymers and chemicals of agricultural importance have the support of chemistry.</p>
+<p>Mathematics, an inevitable discipline, is what one cannot think of without. Systematic approach, aptitude, logic are the beneficiaries of the core mathematics.</p>
+<p>The correct representation of the knowledge and understanding is necessary for the successor in and research and development task. The aspect of humanity deals with the maturing of language skills, learning the mannerism and gaining the justifiable attitude.</p>
+<h2>Vision</h2>
+<p>To Enlighten The Nation Through The Brilliant Cultured Computer Technocrats Aiming Global Vision</p>
+<h2>Mission</h2>
+<ul><li>To Enhance The Quality Of Technical Education in Computer Engineering</li><li>To Equip Students With Technical Skill Related to Computer Engineering For Global Acceptance</li><li>To Develop Cultured Technical Manpower in Computer Engineering For Empowering The Nation</li></ul>

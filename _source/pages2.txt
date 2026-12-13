@@ -1,0 +1,195 @@
+=== /admission/ | Admission
+<h2><strong>ADMISSION NOTIFICATION 2026-27</strong></h2>
+<h2><strong>DTE -CODE : 4229</strong></h2>
+<h4>VACANT SEAT AFTER CAP</h4>
+<table><thead><tr><th>COURSE</th><th>FIRST YEAR</th><th>DIRECT SECOND YEAR</th></tr></thead><tbody>
+<tr><td>Computer Engineering</td><td>27</td><td>7</td></tr>
+<tr><td>Civil Engineering</td><td>46</td><td>25</td></tr>
+<tr><td>Mine and Mine Survyeing</td><td>26</td><td>7</td></tr>
+<tr><td>Electronics &amp; Telecommunication</td><td>22</td><td>19</td></tr>
+<tr><td>Electrical Engineering</td><td>15</td><td>03</td></tr>
+<tr><td>Mechanical Engineering</td><td>41</td><td>33</td></tr></tbody></table>
+<h4>Application are invited from eligible candidates in prescribed admission form available in college for Institute Level Quota and for CAP</h4>
+<table><thead><tr><th>COURSE</th><th>SANCTIONED INTAKE</th><th>CAP SEATS</th><th>INSTITUTE LEVEL QUOTA SEATS</th><th>HINDI MINORITY SEATS</th></tr></thead><tbody>
+<tr><td>Computer Engineering</td><td>60</td><td>29</td><td>00</td><td>31</td></tr>
+<tr><td>Civil Engineering</td><td>60</td><td>29</td><td>00</td><td>31</td></tr>
+<tr><td>Mine and Mine Survyeing</td><td>60</td><td>17</td><td>12</td><td>31</td></tr>
+<tr><td>Electronics &amp; Telecommunication</td><td>30</td><td>15</td><td>06</td><td>09</td></tr>
+<tr><td>Electrical Engineering</td><td>60</td><td>29</td><td>00</td><td>31</td></tr>
+<tr><td>Mechanical Engineering</td><td>60</td><td>29</td><td>00</td><td>31</td></tr></tbody></table>
+<h3>Schedule of Admission Event (Institute Level &amp; Vacancy After CAP Round)</h3>
+<ol><li>Start of admission Request form in college Institute/ CAP – —</li><li>Last date of Submission of admission Request form in college Institute/CAP- 09/8/2026</li><li>Display of College Merit List – 10/8/2026</li><li>Institute Level admission (Round-I) – 10/8/26 to 12/8/26</li><li>Institute Level admission for vacant seats (Round -II) – 13/8/26 to 14/8/26</li><li>Admission Confirmation at Institute (Spot) – —</li></ol>
+<h5><em><strong>Note</strong></em></h5>
+<h5>CAP Registration by candidate is mandatory for Minority Quota , Institute Level Quota and CAP vacancy</h5>
+<h5>All Admissions will be carried out as per guidelines of competent Authority for the Session 2026-27</h5>
+<h2><strong>Eligibility Criteria</strong></h2>
+<ol><li>The Candidate must have passed secondary school certificate (SSC) Examination of Maharashtra state board of secondary School or equivalent examination of other boards</li><li>The required educational qualification for direct second year admission to Diploma in Engineering is as follows. Eligibility norms for the specific branches of diploma programs shall be as per the MSBTE Guidelines.</li><li>Admission Rule and registration will be as per the directives of The Director, Technical Education, Mumbai</li></ol>
+<h2><strong>Eligibility Criteria for Direct Second Year</strong></h2>
+<table><thead><tr><th>Qualification</th><th>Percent Required</th><th>Category</th></tr></thead><tbody>
+<tr><td>HSC Science</td><td>Pass</td><td>For All Categories (Open &amp; Reserved)</td></tr>
+<tr><td>HSC Technical</td><td>Passed with minimum 35 %</td><td>For All Categories (Open &amp; Reserved)</td></tr>
+<tr><td>HSC Vocational</td><td>Pass</td><td>For All Categories (Open &amp; Reserved)</td></tr>
+<tr><td>ITI</td><td>Passed</td><td>For All Categories (Open &amp; Reserved)</td></tr>
+<tr><td>COE</td><td>Passed</td><td>For All Categories (Open &amp; Reserved)</td></tr></tbody></table>
+<h3>Schedule of Admission Event (Institute Level &amp; Vacancy After CAP Round) Direct Second Year</h3>
+<ol><li>Start of admission Request form in college Institute/ CAP – —</li><li>Last date of Submission of admission Request form in college Institute/CAP- 10/8/2026</li><li>Display of College Merit List – 11/8/2026</li><li>Institute Level admission (Round-I) – 11/8/26 to 12/8/26</li><li>Institute Level admission for vacant seats (Round -II) – 13/8/26 to 14/8/26</li><li>Admission Confirmation at Institute (Spot) – —</li></ol>
+<h2><strong>FEES STRUCTURE</strong></h2>
+<ol><li>The fees structure for Diploma in Engineering Courses is decided by Government of Maharashtra and approved by DTE. The fees structure is subject to revision by the Shikshan Shulk Samiti.</li><li>For the year 2024 – 25 the Shikshan Shulk Samiti has decided fees as follows</li></ol>
+<table><thead><tr><th>FEES STRUCTURE</th></tr></thead><tbody><tr><td>Total Fees – Rs.48,000</td></tr></tbody></table>
+<ol><li>All postmatric scholarship scheme of central and state Govt.applicable to all students in all institute for more details visit website.</li></ol>
+<h3><a href="https://mahadbt.maharashtra.gov.in/">https://mahadbt.maharashtra.gov.in/</a></h3>
+<h2><strong>List of documents required for admission</strong></h2>
+<table><thead><tr><th>Sr.No</th><th>List of Documents</th></tr></thead><tbody>
+<tr><td>1.</td><td>Passing Certificate of Standard 10th</td></tr>
+<tr><td>2.</td><td>Passing Certificate of Standard HSC (For Direct Second Year)</td></tr>
+<tr><td>3.</td><td>School leaving certificate</td></tr>
+<tr><td>4.</td><td>Caste Certificate with Category (If Applicable))</td></tr>
+<tr><td>5.</td><td>Non Creamy Layer Certificate (OBC/NT(B,C,D)/SBC)(If Applicable)</td></tr>
+<tr><td>6.</td><td>Nationality Certificate</td></tr>
+<tr><td>7.</td><td>Domicile Certificate for Maharashtra State Candidate</td></tr>
+<tr><td>8.</td><td>Migration certificate for other state candidate</td></tr>
+<tr><td>9.</td><td>Income certificate of Father/Mother/Parent</td></tr>
+<tr><td>10.</td><td>3 photocopies set of each documents</td></tr>
+<tr><td>11.</td><td>3 passport size photographs</td></tr></tbody></table>
+<h2><strong>List of documents required for Scholarships</strong></h2>
+<table><thead><tr><th>Sr.No</th><th>List of Documents</th></tr></thead><tbody>
+<tr><td>1.</td><td>Passing Certificate of Standard 10th</td></tr>
+<tr><td>2.</td><td>Passing Certificate of Standard HSC ( for Direct Second Year)</td></tr>
+<tr><td>3.</td><td>Caste Certificate with Category</td></tr>
+<tr><td>4.</td><td>Non Creamy Layer Certificate (OBC/NT(B,C,D)/SBC)</td></tr>
+<tr><td>5.</td><td>Nationality/Domacile/Age Certificate</td></tr>
+<tr><td>6.</td><td>Income certificate of Father/Mother/Parent</td></tr>
+<tr><td>7.</td><td>Admission Fees receipt</td></tr>
+<tr><td>8.</td><td>Scholarship or free ship number if received previously</td></tr>
+<tr><td>9.</td><td>Ration Card</td></tr>
+<tr><td>10.</td><td>CAP Letter</td></tr>
+<tr><td>11.</td><td>Nationalise Bank Passbook Linked with Adhar Number</td></tr></tbody></table>
+<h3>Admission Process<br><a href="https://www.dtemaharashtra.gov.in/indexview.html">https://www.dtemaharashtra.gov.in/indexview.html</a></h3>
+=== /library/ | Library
+<p><img src="@U/2024/09/1.jpg"></p>
+<p>The library facilities include reading room facility with issuing of text/reference books, access to digital library, book bank facility to students. The library has subscription of national journals of the relevant departments, reputed daily newspapers, multimedia PCs for database.<br> Reading room can accommodate more than 80 students. It has also audio visual, internet, facility.<br> In the reading room of library, students, faculty and staff access the daily Marathi, Hindi &amp; English newspapers and Adequate number of textbooks, reference books and journals are available in the library for each program.<br> In addition to this Students have direct access to library for issuing textbooks, reading reference books, journals, newspapers, and magazines.<br> Library induction program is conducted for newly admitted students so that they are aware of Library rules &amp; regulation. With this they can utilize the Library facilities for their academics &amp; overall development.<br> Library timings are extended beyond regular college working hours during examination period and preparation days.</p>
+<table><tbody>
+<tr><td><strong>Timings: During working day</strong></td><td><strong>09:00 AM to 06:00 PM</strong></td></tr>
+<tr><td><strong>Number of library staff</strong></td><td>03</td></tr>
+<tr><td><strong>Number of library staff with degree in Library</strong></td><td>01</td></tr>
+<tr><td><strong>Library Management Software</strong></td><td>Yes</td></tr>
+<tr><td><strong>Issue/return records</strong></td><td>Yes</td></tr>
+<tr><td><strong>Digital Library</strong></td><td>10 Computers with Internet</td></tr>
+<tr><td><strong>Area of Library (in sqmt)</strong></td><td>350</td></tr>
+<tr><td><strong>Reading Space (in sqmt)</strong></td><td>100</td></tr>
+<tr><td><strong>Number of seats in reading space</strong></td><td>80</td></tr>
+<tr><td><strong>Number of users (issue book) average per day</strong></td><td>50</td></tr></tbody></table>
+<p><strong>Library at a Glance</strong>:</p>
+<table><tbody>
+<tr><td><strong>Total Area</strong></td><td><strong>350 sqmt</strong></td></tr>
+<tr><td><strong>Total Seating Capacity</strong></td><td>80</td></tr>
+<tr><td><strong>Total No of Books</strong></td><td>21000</td></tr>
+<tr><td><strong>Total No of Titles</strong></td><td>4088</td></tr>
+<tr><td><strong>Total No of Journals</strong></td><td>26 (National: 20, International: 6)</td></tr>
+<tr><td><strong>Total No of E-Books</strong></td><td>3120</td></tr>
+<tr><td><strong>Total No of PCs</strong></td><td>10</td></tr>
+<tr><td><strong>Total No of Newspapers</strong></td><td>5</td></tr>
+<tr><td><strong>Total No of Project Report (in department Library)</strong></td><td>More than 1000</td></tr></tbody></table>
+<h2><strong>Digital library</strong>:</h2>
+<p>A digital library is a virtual collection of digital resources which includes E books, text, images, videos and audio files that are organized, stored and made accessible through digital means. It is an online platform that provides user with access to a wide range of digital content.</p>
+<p><img src="@U/2024/09/digital-liabary.png"><img src="@U/2024/09/Delnet-744x1024.jpeg"></p>
+<h2><strong>Students Book Scheme</strong>:</h2>
+<ul><li>Students will receive books on</li><li>Book Bank Scheme: In book bank scheme SC/ST category students of first year will get set of books, containing 1 book for each subject. The set will be returned back after the end of each semester i.e. 15th December for odd semester &amp; 15th May for even semester &amp; yearly pattern. These books will not be exchanged.</li><li>Library card scheme: In Library card scheme students will receive 3 books for a duration of 10 days.</li><li>Books on College I-card: On College I-card student will receive 1 book for reading in the library reading section. The book should be returned immediately before leaving the reading section.</li><li>Books on deposits: This scheme is applicable for students only, in which students can deposit double the cost of the book and issue the book for exam period and should return immediately after the examination. On return of the books the amount will be refunded to the student, if he/she fails to return the books then the amount will not be refunded in addition penalty will be applicable as per lost of book.</li></ul>
+<h2><strong>Staff Book Scheme</strong>:</h2>
+<ul><li>All staff are entitled to get books from the library on their account.</li><li>Maximum 5 books shall be issued the teaching staff.</li><li>Maximum 10 books shall be issued to the HOD. HODs are authorized to issue 2 more books on their names for the toppers in class.</li><li>It is compulsory for every employee to return books available on their account before 15th May every year.</li><li>In case, no book is received till 15th May then an amount equal to double of cost of book will be recovered by the staff or for rare book staff has to make a purchase and give the book in library at their own cost (as case may be).</li></ul>
+<h2><strong>Accessibility to students</strong>:</h2>
+<ul><li>Library is accessible to all students, faculty, and staff (open access system).</li><li>Library is open to access during 09:00 AM to 06:00 PM on regular working days.</li><li>Library working hours are extended during exam period 09:00 AM to 08:00 PM.</li><li>Daily 50-60 students and faculty access it for literature survey, seminars, project work, study purpose and preparing for Competitive Exams</li><li>Daily one-hour period is scheduled in the time table, in which the students are accomplished with the mentor appointed. So that effective utilization of Library &amp; its facilities can be done by students.</li><li>Library Committee is established in the Institute for smooth functioning and also to guide the students about the books/reference material available and library process.</li></ul>
+=== /infrastructure/ | Infrastructure
+<h3>Board Room</h3>
+<p>Institution has well facilitated Board Room where various meetings are arranged throughout the year</p>
+<div class="gal"><img src="@U/2024/09/br1-300x225.jpg"><img src="@U/2024/09/br4-300x220.jpg"><img src="@U/2024/09/br2-300x225.jpg"></div>
+<h3>Multipurpose Hall</h3>
+<p>Institution has well facilitated Multipurpose hall where various programs are arranged throughout the year.</p>
+<div class="gal"><img src="@U/2024/09/WhatsApp-Image-2024-03-15-at-3.26.37-PM-2-300x225.jpeg"><img src="@U/2024/09/WhatsApp-Image-2024-03-15-at-3.26.47-PM-2-2-300x225.jpeg"><img src="@U/2024/09/04-300x225.jpeg"></div>
+<h3>Computer Center</h3>
+<p>The Institution has a Computer Center facility.</p>
+<div class="gal"><img src="@U/2024/09/IMG_20240820_143858-300x226.jpg"><img src="@U/2024/09/IMG_20240820_144100-300x226.jpg"><img src="@U/2024/09/IMG_20240820_144247-300x226.jpg"></div>
+<h3>Audio Video Hall</h3>
+<p>The Institution has a conference-cum-seminar hall with modern AV and video conferencing facilities.</p>
+<div class="gal"><img src="@U/2024/09/av1-300x225.jpg"><img src="@U/2024/09/avhall-1-300x225.jpg"><img src="@U/2024/09/WhatsApp-Image-2024-09-03-at-6.46.18-PM-1-300x225.jpeg"></div>
+<h3>Language Lab</h3>
+<p>English language lab is equipped with projector screen, wireless microphone, wireless presentation devices and other sound arrangements which are useful for conducting practical sessions.</p>
+<div class="gal"><img src="@U/2024/09/IMG_20240820_142557-300x226.jpg"><img src="@U/2024/09/IMG_20240820_142618-300x226.jpg"><img src="@U/2024/09/ll2-300x226.jpg"></div>
+<h3>Library</h3>
+<p>Our Institution’s library is a valuable resource and treasure house of knowledge for Students .It has reading room facility.</p>
+<div class="gal"><img src="@U/2024/03/lib1-300x225.jpg"><img src="@U/2024/03/lib2-300x224.jpg"><img src="@U/2016/03/Library-b-300x194.jpg"></div>
+<h3>Drawing Hall</h3>
+<p>The College has well-lit large drawing halls with specially fabricated drawing tables convenient for students.</p>
+<div class="gal"><img src="@U/2024/09/WhatsApp-Image-2024-09-03-at-2.18.37-PM1-300x139.jpeg"><img src="@U/2024/09/WhatsApp-Image-2024-09-03-at-2.18.37-PM-300x139.jpeg"><img src="@U/2024/09/WhatsApp-Image-2024-09-03-at-2.18.38-PM1-300x139.jpeg"></div>
+=== /internet-facility/ | Internet Facility
+<h3>Available bandwidth</h3>
+<ul><li>Name of the Internet provider: UCN</li><li>Available bandwidth: 300 mbps.</li></ul>
+<h3>Wi-Fi availability</h3>
+<p>Wi-Fi facility available in Institute Campus for students &amp; staff. Access points are installed in Corridors for better connectivity of Wi-Fi which covers entire premises.</p>
+<p><img src="@U/2024/09/wifi.jpg"></p>
+<h3>Internet access in labs, classrooms, library and offices of all Departments</h3>
+<p>Internet access is provided in all laboratories, library, and offices of all Departments. Wired network is available throughout the institute, through router, media &amp; switches.</p>
+<p><img src="@U/2024/01/wifi.png"></p>
+=== /sports/ | Sports
+<p>The physical education shapes the individual physically, mentally, socially and morally. The Institution believes in promoting health and physical fitness through sports and games. Students have ample scope for participation at collegiate, inter collegiate and state events. Facilities for indoor and outdoor games are available in the Institution. The students are encouraged to take part in various games like shuttle Cock, Ball Badminton, Table Tennis, Basket Ball, Foot Ball, Volley Ball, Cricket, Athletics etc. Institution is a member of Inter Polytechnic Athletic Association. Students and Staff are regularly participating in the Inter Polytechnic Sports and Games and have won many laurels to our Institution.</p>
+<div class="gal"><img src="@U/2022/11/sports9-300x225.jpg" alt="Inaguration of Volley Ball"><img src="@U/2022/11/sports1-300x225.jpg" alt="Sports"><img src="@U/2022/11/sports2-300x225.jpg" alt="Sports"><img src="@U/2022/11/sports4-300x225.jpg" alt="Inaguration of VolleyBall"><img src="@U/2022/11/sports5-300x225.jpg" alt="Sports"><img src="@U/2022/11/sports6-300x225.jpg" alt="First Runner Up Volley Ball Team"><img src="@U/2022/11/sports7-300x225.jpg" alt="Inaguration of Volley Ball"><img src="@U/2022/11/sports3-300x225.jpg" alt="Prize Distribution"><img src="@U/2022/11/sports8-300x225.jpg" alt="First Runner Up VolleyBall Team"><img src="@U/2016/03/image-1-300x200.jpg"><img src="@U/2016/03/image-2-300x200.jpg"><img src="@U/2016/03/image-6-300x200.jpg"><img src="@U/2016/03/image-7-300x200.jpg"><img src="@U/2016/03/image-8-300x200.jpg"><img src="@U/2016/03/image-15-300x200.jpg"><img src="@U/2024/09/Chess-2-300x225.jpeg" alt="Chess"><img src="@U/2024/09/Chess-1-300x169.jpg" alt="Chess"><img src="@U/2024/09/Chess-1-300x169.jpeg" alt="Chess"><img src="@U/2024/03/sports-300x135.jpg"><img src="@U/2024/03/sports1-300x181.jpg"></div>
+=== /workshops/ | Workshops
+<p>The Institution has well equipped workshops which involves carrying out practical oriented study of various manufacturing activities with the help of sophisticated equipment, machines and tools. Various workshop sections like Machine shop, Welding, Carpentry, Fitting, Sheet Metal, Smithy, Plumbing etc. Also with the assistance of quality supporting staff, students are able to carry out the fabrication work for their project work as part of their course study.</p>
+<div class="gal"><img src="@U/2024/09/IMG_20230826_122115-300x225.jpg"><img src="@U/2024/09/IMG_20230826_122836-300x225.jpg"><img src="@U/2024/09/IMG_20230826_122136-300x225.jpg"><img src="@U/2024/09/IMG_20230826_122419-300x225.jpg"><img src="@U/2024/09/IMG_20230826_122544-300x225.jpg"><img src="@U/2024/09/IMG_20230826_122836-1-300x225.jpg"><img src="@U/2024/09/IMG_20230826_123257-300x225.jpg"><img src="@U/2024/09/IMG_20230826_123535-300x225.jpg"><img src="@U/2024/09/IMG_20230826_123948-300x225.jpg"></div>
+=== /training-placement/ | Training &amp; Placement
+<p><img src="@U/2026/08/WhatsApp-Image-2026-08-05-at-13.13.30.jpeg"></p>
+<h3>OBJECTIVES OF TRAINING &amp; PLACEMENT CELL</h3>
+<ul><li>T&amp;P cell identifies knowledge skills among students and formulate sequence of activities to meet training schedules for appropriate placement</li><li>Arrange Scientific methodology like Psychometric tests or self analysis test to make students competent</li><li>Arrange seminars which will be helpful to students acquiring knowledge</li><li>Arranging Trainings and workshops which help them to enhance their potential</li><li>Interaction of T&amp;P cell with Industries, Entrepreneurs and Employers for recruitment</li><li>Creating students profile database</li><li>Arranging Industrial Visits which is part of their curriculum</li><li>Arranging Expert Lectures and Guest Lectures for students from Specialized personalities</li><li>Arranging Soft Skills training and sessions which help them improve their personality</li><li>Arranging GDs, various competitions and Technical events branch wise like Quiz Competitions, Paper Presentations, and Project Exhibitions etc. Which make them confident to act</li><li>Arranging Recruitment program, conducting interviews</li></ul>
+<h3>TRAINING AND PLACEMENT CELL ACTIVITIES</h3>
+<h4>Session 2025-26</h4>
+<p>We are glad to announce that PUNE KSPG Automotive India Pvt. Ltd. (German MNC), a subsidiary of Rheinmetall. Invite for placement is scheduled on January 30 &amp; 31, 2026, at Bajaj Chandrapur Polytechnic. Eligibility : Graduate Diploma and Final-year Diploma students</p>
+<p><img src="@U/2026/01/WhatsApp-Image-2026-01-21-at-15.22.20.jpeg"></p>
+<p>Google link: <a href="https://forms.gle/P5i3o3rbZPzP5BLa8">https://forms.gle/P5i3o3rbZPzP5BLa8</a></p>
+<h4>Session 2023-24</h4>
+<table><thead><tr><th>Name of EXPERT PERSON</th><th>Year</th><th>Program</th><th>Date of Conduct of Activity</th><th>No. of Beneficiaries</th><th>Relevance to PO's &amp; PSO's</th><th>Name Of Coordinator</th></tr></thead><tbody>
+<tr><td>Mr. Deepak Vyas</td><td>CO-5I</td><td>CO</td><td>23.9.2023</td><td>40</td><td>PO1 to PO7 and PSO1</td><td>Ms. P. M. Singh</td></tr>
+<tr><td>Mr. Deepak Vyas</td><td>ME-5I</td><td>ME</td><td>25.10.2023</td><td>24</td><td>PO1 to PO7 and PSO3</td><td>Miss A.P. Arewar</td></tr>
+<tr><td>Ms. Saloni Baghawani</td><td>EJ-3I</td><td>EJ</td><td>18.12.2023</td><td>23</td><td>PO1 to PO7 and PSO2</td><td>Ms. M.N. Nagarkar</td></tr>
+<tr><td>Mr. Deepak Vyas</td><td>CE-6I</td><td>CE</td><td>3.1.2024</td><td>16</td><td>PO1 to PO8</td><td>Ms. A. B. Pidurkar</td></tr>
+<tr><td>Mr. Manas Ramteke</td><td>CO-6I</td><td>CO</td><td>6.2.2024</td><td>31</td><td>PO1 to PO7 and PSO3</td><td>Ms. P. M. Singh</td></tr>
+<tr><td>Mr. Manas Ramteke</td><td>CE-6I</td><td>CE</td><td>6.2.2024</td><td>22</td><td>PO1 to PO7 and PSO3</td><td>Ms. A. B. Pidurkar</td></tr>
+<tr><td>Mr. Manas Ramteke</td><td>EJ-6I</td><td>EJ</td><td>6.2.2024</td><td>37</td><td>PO1 to PO7 and PSO3</td><td>Ms. S.S. Chaudhari</td></tr>
+<tr><td>Mr. Er.M. Salik</td><td>ME-5I</td><td>ME</td><td>7.2.2024</td><td>26</td><td>PO1 to PO7 and PSO2</td><td>Miss A.P. Arewar</td></tr>
+<tr><td>MR N. RAMTEKE</td><td>EE 6I</td><td>EE</td><td>8.2.2024</td><td>19</td><td>PO1 to PO7 and PSO2</td><td>Mr G.D. Mitkar</td></tr>
+<tr><td>Mr. M. Salik</td><td>CE-6I</td><td>CE</td><td>21.2.2024</td><td>17</td><td>PO1 to PO7</td><td>Ms. A. B. Pidurkar</td></tr>
+<tr><td>MR. M. SINGH</td><td>MS-31</td><td>MS</td><td>06-03-2024</td><td>47</td><td>PO1 to PO7 and PSO1</td><td>Mr. M.M.Dange</td></tr>
+<tr><td>Mr. Bandu Dhotre</td><td>CO-6I</td><td>CO</td><td>18.3.2024</td><td>35</td><td>PO1 to PO7 and PSO2</td><td>Ms. P. M. Singh</td></tr></tbody></table>
+<h3>Training &amp; Placement Committees</h3>
+<table><thead><tr><th>SR.NO</th><th>NAME</th><th>DESIGNATION</th></tr></thead><tbody>
+<tr><td>1.</td><td>Dr. Pritam Paul</td><td>Training &amp; Placement Officer</td></tr>
+<tr><td>2.</td><td>Ms. Simil Ali</td><td>T&amp;P Co-ordinator, Civil Engineering Department</td></tr>
+<tr><td>3.</td><td>Mr. M.M. Dange</td><td>T&amp;P Co-ordinator, Mechanical Engineering Department</td></tr>
+<tr><td>4.</td><td>Mr. Pratham Khobragade</td><td>T&amp;P Co-ordinator, Computer Engineering Department</td></tr>
+<tr><td>5.</td><td>Mr.Burbere</td><td>T&amp;P Co-ordinator, Mining &amp; Mine Surveying Department</td></tr>
+<tr><td>6.</td><td>Ms. Trupti Borgamwar</td><td>T&amp;P Co-ordinator, Industrial Electronics Department</td></tr>
+<tr><td>8.</td><td>Ms. Neha Dandekar</td><td>T&amp;P Co-ordinator, Electrical Engineering Department</td></tr></tbody></table>
+<h3>Campus Placement</h3>
+<div class="gal"><img src="@U/2022/11/bajaj-Auto1-300x225.jpg"><img src="@U/2022/11/kesoram3-300x225.jpg"><img src="@U/2022/11/kesoram2-300x225.jpg"><img src="@U/2022/11/kesoram1-300x225.jpg"><img src="@U/2022/11/bajaj-Auto3-225x300.jpg"><img src="@U/2022/11/Bajaj-Auto2-300x225.jpg"></div>
+=== /ed-cell/ | ED Cell
+<p>MSBTE has introduced a subject on Entrepreneurship Development program for the final year students. Globalization, liberalization and privatization along with revolution in information technology have opened up new opportunities transforming lives of masses. In this context, there is immense opportunity of establishing manufacturing, service, trading, marketing and consultancy enterprises by diploma engineer. Our fast growing economy provides ample scope for diploma engineers to succeed as an entrepreneur. Entrepreneurship requires distinct skill sets which are attempted to be developed through this course. To begin with, this course aims to develop the competency and the related outcomes in order to start small enterprises.</p>
+<p>The aim of this course is to help the student to attain the following industry identified competency:</p>
+<ul><li>Identify entrepreneurial traits.</li><li>Identify the business opportunities that is suitable to demographic conditions.</li><li>Use the support systems to zero down the challenges to execute your business idea.</li><li>Develop comprehensive business plans.</li><li>Prepare plans to manage the enterprise effectively.</li></ul>
+<p>Activities supported by Entrepreneurship Development Cell are:</p>
+<ul><li>Encouragement and enhancement knowledge of students who are interested in starting a business and to provide ideas for starting their own business after completion of diploma.</li><li>Conduct awareness and development program for the students at the institute.</li><li>Conduct industrial visits, expert lectures, seminars, training program and workshops in the related fields of interest and need.</li><li>Develop a strong database on all the industrial activities, government policies etc.</li><li>Promote entrepreneurs in the thrust areas..</li></ul>
+<h2>Entrepreneurship Development committee</h2>
+<p><img src="@U/2024/09/BCPC-ED-Cell-Committee-2022-23-scaled.jpg"></p>
+<h2>Activities under EDC:</h2>
+<table><thead><tr><th>Sr No</th><th>Name of the Activity</th><th>No of Beneficiaries</th><th>Date</th></tr></thead><tbody>
+<tr><td>1</td><td>Entrepreneurship Awareness Camp (EAC) by MCED</td><td>50</td><td>14/03/2024 &amp; 16/03/2024</td></tr>
+<tr><td>2</td><td>Workshop on PC Troubleshooting and Laptop Repairing</td><td>62</td><td>15/02/2024</td></tr>
+<tr><td>3</td><td>Workshop on Computer Networking</td><td>50</td><td>17/02/2024</td></tr>
+<tr><td>4</td><td>Visit to Code Infosystems</td><td>67</td><td>26/10/2023</td></tr>
+<tr><td>5</td><td>Industrial Visit at GTPL Chandrapur</td><td>70</td><td>17/10/2023</td></tr>
+<tr><td>6</td><td>Visit to Construction Site</td><td>17</td><td>26/10/2023</td></tr>
+<tr><td>7</td><td>Visit to Kabra Engineering</td><td>17</td><td>4/10/2023</td></tr></tbody></table>
+<h2>Entrepreneurship Awareness Camp &amp; Activities</h2>
+<div class="gal"><img src="@U/2024/09/EDC-300x212.jpg"><img src="@U/2024/09/IMG_20240314_120844-300x225.jpg"><img src="@U/2024/09/IMG_20240314_125736-300x225.jpg"><img src="@U/2024/09/20240314_115039AMByGPSMapCamera-300x225.jpg"><img src="@U/2024/09/20240314_114645AMByGPSMapCamera-300x225.jpg"><img src="@U/2024/09/WhatsApp-Image-2024-03-15-at-10.00.36-PM-4-225x300.jpeg"><img src="@U/2024/09/WhatsApp-Image-2024-03-15-at-3.26.49-PM-2-225x300.jpeg"><img src="@U/2024/09/WhatsApp-Image-2024-03-15-at-3.26.47-PM-2-300x225.jpeg"><img src="@U/2024/09/WhatsApp-Image-2024-03-15-at-3.26.37-PM-300x225.jpeg"><img src="@U/2024/09/WhatsApp-Image-2024-03-15-at-3.26.35-PM-1-225x300.jpeg"><img src="@U/2024/09/20240320_50030PMByGPSMapCamera-300x225.jpg"><img src="@U/2024/09/20240320_123333PMByGPSMapCamera-300x225.jpg"></div>
+<h2>Investor Awareness Program</h2>
+<div class="gal"><img src="@U/2024/09/Investor-Awareness-Program-150x150.jpg"><img src="@U/2024/09/WhatsApp-Image-2024-08-12-at-4.12.56-PM-150x150.jpeg"><img src="@U/2024/09/WhatsApp-Image-2024-08-12-at-4.12.47-PM-150x150.jpeg"><img src="@U/2024/09/WhatsApp-Image-2024-08-12-at-4.12.54-PM-150x150.jpeg"></div>
+<h2>Institute Alumni as Entrepreneur</h2>
+<p><img src="@U/2024/09/1-2.jpg"></p>

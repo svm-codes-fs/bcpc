@@ -1,0 +1,882 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bajaj Chandrapur Polytechnic, Chandrapur</title>
+<meta name="description" content="Bajaj Chandrapur Polytechnic Chandrapur — flagship institute of Sarvodaya Mahila Mandal, nurturing engineering professionals since 1985. Affiliated to MSBTE, approved by AICTE.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --primary:#0F766E; --primary-600:#0D9488; --primary-900:#0B3B38;
+  --secondary:#2DD4BF; --accent:#D97706; --accent-soft:#FEF3C7;
+  --bg:#F7FBFA; --fg:#0F2E2C; --card:#FFFFFF; --muted:#E8F1F0; --muted-fg:#4B5B5A;
+  --border:#D5E6E3; --ring:#0D9488;
+  --font-h:'Outfit',system-ui,sans-serif; --font-b:'Work Sans',system-ui,sans-serif;
+  --r:18px; --shadow:0 1px 2px rgba(15,46,44,.06),0 8px 24px -8px rgba(15,46,44,.14);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --container:1240px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:var(--font-b);font-size:16px;line-height:1.6;color:var(--fg);background:var(--bg);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--ring);outline-offset:3px;border-radius:6px}
+h1,h2,h3,h4{font-family:var(--font-h);line-height:1.12;letter-spacing:-.02em}
+.container{width:min(100% - 40px,var(--container));margin-inline:auto}
+.skip{position:absolute;left:-999px;top:8px;background:var(--primary);color:#fff;padding:10px 16px;border-radius:8px;z-index:200}
+.skip:focus{left:8px}
+.icon{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* progress */
+.progress{position:fixed;inset:0 0 auto 0;height:3px;background:linear-gradient(90deg,var(--accent),var(--secondary));transform-origin:0 50%;transform:scaleX(0);z-index:120}
+
+/* topbar */
+.topbar{background:#07201E;color:#CDE7E3;font-size:13.5px}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;gap:16px;min-height:40px;flex-wrap:wrap}
+.topbar a{display:inline-flex;align-items:center;gap:6px;padding:6px 0}
+.topbar a:hover{color:#fff}
+.topbar .icon{width:15px;height:15px}
+.tb-left,.tb-right{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.chip{border:1px solid rgba(255,255,255,.18);border-radius:99px;padding:2px 10px;font-size:12px;letter-spacing:.04em}
+
+/* header */
+header.site{position:sticky;top:0;z-index:100;background:rgba(11,59,56,.9);color:#E6F3F1;backdrop-filter:saturate(1.4) blur(14px);-webkit-backdrop-filter:saturate(1.4) blur(14px);border-bottom:1px solid transparent;transition:transform .45s var(--ease),border-color .3s,box-shadow .3s}
+header.site.scrolled{border-color:rgba(255,255,255,.08);box-shadow:0 6px 24px -14px rgba(15,46,44,.3)}
+header.site.hide{transform:translateY(-100%)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand{flex:none}
+.brand img{width:clamp(200px,21vw,290px);height:auto;flex:none}
+.brand-t{display:flex;flex-direction:column;line-height:1.15}
+.brand-t b{font-family:var(--font-h);font-size:17px;font-weight:700;color:var(--primary-900)}
+.brand-t span{font-size:12px;color:var(--muted-fg)}
+.menu{display:flex;align-items:center;gap:2px;list-style:none}
+.menu>li{position:relative}
+.menu>li>a,.menu>li>button{display:flex;align-items:center;gap:4px;padding:10px 9px;white-space:nowrap;border-radius:10px;font-size:14.5px;font-weight:500;transition:background .2s,color .2s;min-height:44px}
+.menu>li>a:hover,.menu>li>button:hover,.menu>li:focus-within>button{background:rgba(255,255,255,.1);color:#FCD34D}
+.menu .chev{width:14px;height:14px;transition:transform .25s var(--ease)}
+.menu>li:hover .chev,.menu>li:focus-within .chev{transform:rotate(180deg)}
+.drop{color:var(--fg);position:absolute;top:calc(100% + 6px);left:0;min-width:250px;background:var(--card);border:1px solid var(--border);border-radius:14px;padding:8px;box-shadow:var(--shadow);list-style:none;opacity:0;visibility:hidden;transform:translateY(8px) scale(.98);transform-origin:top left;transition:opacity .22s var(--ease),transform .22s var(--ease),visibility .22s}
+.menu>li:nth-last-child(-n+2) .drop{left:auto;right:0;transform-origin:top right}
+.menu>li:hover .drop,.menu>li:focus-within .drop{opacity:1;visibility:visible;transform:none}
+.drop a{display:block;padding:9px 12px;border-radius:9px;font-size:14px;color:var(--muted-fg);transition:background .18s,color .18s,padding .18s}
+.drop a:hover{background:var(--muted);color:var(--primary);padding-left:16px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:99px;font-family:var(--font-h);font-weight:600;font-size:15px;transition:transform .25s var(--ease),box-shadow .25s,background .25s,color .25s;will-change:transform}
+.btn-accent{background:var(--accent);color:#1A1205;box-shadow:0 8px 22px -10px rgba(217,119,6,.7)}
+.btn-accent:hover{background:#B45309;color:#fff}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-900)}
+.btn-ghost{border:1.5px solid rgba(255,255,255,.55);color:#fff}
+.btn-ghost:hover{background:#fff;color:var(--primary-900)}
+.btn .icon{width:18px;height:18px;transition:transform .25s var(--ease)}
+.btn:hover .icon.arrow{transform:translateX(4px)}
+.burger{display:none;width:48px;height:48px;border-radius:12px;align-items:center;justify-content:center;background:rgba(255,255,255,.1);color:#fff}
+
+/* mobile drawer */
+.drawer{position:fixed;inset:0;z-index:150;pointer-events:none}
+.drawer .scrim{position:absolute;inset:0;background:rgba(11,59,56,.45);opacity:0;transition:opacity .3s}
+.drawer .panel{position:absolute;right:0;top:0;bottom:0;width:min(88vw,380px);background:var(--card);transform:translateX(100%);transition:transform .45s var(--ease);overflow-y:auto;padding:20px}
+.drawer.open{pointer-events:auto}
+.drawer.open .scrim{opacity:1}
+.drawer.open .panel{transform:none}
+.drawer-h{background:var(--primary-900);margin:-20px -20px 12px;padding:16px 20px;display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.drawer details{border-bottom:1px solid var(--border)}
+.drawer summary,.drawer .solo{display:flex;justify-content:space-between;align-items:center;padding:14px 4px;font-weight:600;font-family:var(--font-h);cursor:pointer;list-style:none;min-height:48px}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer details[open] summary .chev{transform:rotate(180deg)}
+.drawer .chev{transition:transform .25s}
+.drawer details a{display:block;padding:10px 14px;color:var(--muted-fg);font-size:15px}
+.drawer .solo{border-bottom:1px solid var(--border)}
+
+/* hero */
+.hero{position:relative;min-height:min(92vh,860px);display:flex;align-items:flex-end;color:#fff;overflow:hidden;isolation:isolate}
+.hero-slides{position:absolute;inset:0;z-index:-2}
+.hero-slides img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.12);transition:opacity 1.4s var(--ease)}
+.hero-slides img.on{opacity:1;animation:kb 9s linear forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(11,59,56,.25) 0%,rgba(11,59,56,.55) 45%,rgba(7,32,30,.92) 100%)}
+.hero-inner{padding:120px 0 56px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--secondary)}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor}
+.hero h1{font-size:clamp(38px,6.4vw,84px);font-weight:700;max-width:16ch;margin:16px 0 20px}
+.hero h1 .hl{color:#FCD34D}
+.hero p.lead{font-size:clamp(16px,1.5vw,19px);max-width:58ch;color:#DDEDEA}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:32px}
+.split .w{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.08em}
+.split .w>span{display:inline-block}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;margin-top:56px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.14);border-radius:var(--r);overflow:hidden;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.hero-stats div{background:rgba(7,32,30,.45);padding:20px 22px}
+.hero-stats b{display:block;font-family:var(--font-h);font-size:clamp(26px,3vw,36px);font-weight:700;color:#fff}
+.hero-stats span{font-size:13.5px;color:#BFD9D5}
+.slide-ctrl{position:absolute;right:max(20px,calc((100vw - var(--container))/2));top:130px;display:flex;gap:10px}
+.slide-ctrl button{width:48px;height:48px;border-radius:50%;border:1px solid rgba(255,255,255,.4);display:grid;place-items:center;color:#fff;transition:background .2s}
+.slide-ctrl button:hover{background:rgba(255,255,255,.18)}
+
+/* ticker */
+.ticker{background:var(--accent);color:#1A1205;overflow:hidden;border-block:1px solid #B45309}
+.ticker-in{display:flex;align-items:center}
+.ticker-label{flex:none;background:var(--primary-900);color:#FCD34D;font-family:var(--font-h);font-weight:700;font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding:14px 20px;display:flex;align-items:center;gap:8px;z-index:1}
+.ticker-track{display:flex;gap:48px;white-space:nowrap;padding:14px 0;animation:tick 34s linear infinite;font-weight:600;font-size:15px}
+.ticker:hover .ticker-track{animation-play-state:paused}
+.ticker-track a{display:inline-flex;align-items:center;gap:10px}
+.ticker-track a::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--primary-900)}
+.ticker-track a:hover{text-decoration:underline}
+@keyframes tick{to{transform:translateX(-50%)}}
+
+/* sections */
+section{position:relative}
+.sec{padding:clamp(72px,10vw,128px) 0}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:48px;flex-wrap:wrap}
+.sec-h h2{font-size:clamp(30px,4.2vw,52px);font-weight:700;max-width:20ch;margin-top:12px;color:var(--primary-900)}
+.sec-h p{max-width:46ch;color:var(--muted-fg)}
+.eyebrow.dark{color:var(--primary)}
+.reveal{will-change:transform,opacity}
+
+/* inspiration */
+.inspire{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(32px,6vw,80px);align-items:center}
+.portrait{position:relative;max-width:420px}
+.portrait .frame{border-radius:28px;overflow:hidden;aspect-ratio:4/5;background:var(--muted);box-shadow:var(--shadow)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.portrait .tag{position:absolute;left:-16px;bottom:28px;background:var(--card);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow);border:1px solid var(--border)}
+.portrait .tag small{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+.portrait .tag b{font-family:var(--font-h);font-size:18px;color:var(--primary-900)}
+.portrait .ring{position:absolute;right:-28px;top:-28px;width:120px;height:120px;border:2px dashed var(--secondary);border-radius:50%;z-index:-1}
+.vm{display:grid;gap:20px}
+.vm-card{background:var(--card);border:1px solid var(--border);border-radius:var(--r);padding:28px;box-shadow:var(--shadow)}
+.vm-card h3{display:flex;align-items:center;gap:12px;font-size:14px;letter-spacing:.16em;text-transform:uppercase;color:var(--primary);margin-bottom:12px}
+.vm-card h3 .ic{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--muted);color:var(--primary)}
+.vm-card .quote{font-family:var(--font-h);font-size:clamp(20px,2.2vw,26px);font-weight:600;color:var(--primary-900);line-height:1.3}
+.vm-card ul{list-style:none;display:grid;gap:12px}
+.vm-card li{display:flex;gap:12px;align-items:flex-start;font-size:16.5px}
+.vm-card li .icon{color:var(--accent);margin-top:3px}
+
+/* welcome */
+.welcome{background:var(--primary-900);color:#D6EAE7;overflow:hidden}
+.welcome .sec-h h2{color:#fff}
+.welcome .eyebrow{color:var(--secondary)}
+.welcome-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(32px,5vw,72px);align-items:start}
+.welcome-text p{margin-bottom:18px;font-size:17px}
+.welcome-text p:first-child{font-size:clamp(19px,1.8vw,23px);color:#fff;font-family:var(--font-h);font-weight:500;line-height:1.45}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.more>div{overflow:hidden}
+.more.open{grid-template-rows:1fr}
+.toggle-more{display:inline-flex;align-items:center;gap:8px;color:#FCD34D;font-weight:600;min-height:44px}
+.toggle-more .icon{transition:transform .3s}
+.toggle-more[aria-expanded="true"] .icon{transform:rotate(180deg)}
+.badges{display:grid;gap:14px}
+.badge{display:flex;gap:16px;align-items:center;padding:20px;border-radius:var(--r);background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);transition:background .25s,transform .25s var(--ease)}
+.badge:hover{background:rgba(255,255,255,.09);transform:translateX(6px)}
+.badge .ic{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:rgba(45,212,191,.14);color:var(--secondary);flex:none}
+.badge b{display:block;font-family:var(--font-h);color:#fff;font-size:17px}
+.badge span{font-size:14px;color:#A9C8C3}
+.welcome .blob{position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(45,212,191,.22),transparent 65%);right:-160px;top:-120px;pointer-events:none}
+
+/* departments */
+.depts{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:20px}
+.dept{position:relative;display:flex;flex-direction:column;gap:14px;padding:28px;min-height:230px;background:var(--card);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s,border-color .35s;isolation:isolate}
+.dept::before{content:"";position:absolute;inset:0;background:linear-gradient(135deg,var(--primary),var(--primary-900));opacity:0;transition:opacity .35s;z-index:-1}
+.dept:hover{transform:translateY(-6px);box-shadow:0 22px 40px -20px rgba(15,118,110,.55);border-color:transparent;color:#fff}
+.dept:hover::before{opacity:1}
+.dept .ic{width:56px;height:56px;border-radius:16px;display:grid;place-items:center;background:var(--muted);color:var(--primary);transition:background .35s,color .35s,transform .35s var(--ease)}
+.dept:hover .ic{background:rgba(255,255,255,.14);color:#FCD34D;transform:rotate(-8deg) scale(1.06)}
+.dept .ic .icon{width:28px;height:28px}
+.dept h3{font-size:21px;font-weight:600}
+.dept p{font-size:14.5px;color:var(--muted-fg);transition:color .35s}
+.dept:hover p{color:#CDE7E3}
+.dept .go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:14px;color:var(--primary);transition:color .35s}
+.dept:hover .go{color:#FCD34D}
+.dept .num{position:absolute;right:20px;top:14px;font-family:var(--font-h);font-size:56px;font-weight:800;color:var(--muted);transition:color .35s;z-index:-1}
+.dept:hover .num{color:rgba(255,255,255,.08)}
+
+/* achievers + news */
+.split-2{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.panel{background:var(--card);border:1px solid var(--border);border-radius:24px;padding:28px;box-shadow:var(--shadow)}
+.panel h3{font-size:22px;color:var(--primary-900);display:flex;align-items:center;gap:10px;margin-bottom:20px}
+.panel h3 .icon{color:var(--accent)}
+.achievers{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ach{border-radius:16px;overflow:hidden;background:var(--muted);aspect-ratio:1/1;position:relative}
+.ach img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.ach:hover img{transform:scale(1.06)}
+.news-list{list-style:none;display:grid;gap:10px}
+.news-list a{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;border:1px solid var(--border);transition:border-color .2s,background .2s,transform .25s var(--ease);min-height:56px}
+.news-list a:hover{background:var(--muted);border-color:var(--secondary);transform:translateX(4px)}
+.news-list .ic{width:40px;height:40px;border-radius:11px;display:grid;place-items:center;background:var(--accent-soft);color:#92400E;flex:none}
+.news-list b{font-weight:600;font-size:15.5px}
+.news-list .arrow{margin-left:auto;color:var(--primary)}
+.events{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:28px}
+.event{display:flex;gap:16px;align-items:center;padding:18px;border-radius:16px;background:var(--card);border:1px solid var(--border);transition:transform .3s var(--ease),box-shadow .3s}
+.event:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.event .cal{width:56px;height:60px;border-radius:12px;background:var(--primary);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;flex:none;overflow:hidden}
+.event .cal span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;background:var(--accent);color:#1A1205;width:100%;text-align:center;padding:2px 0;font-weight:700}
+.event .cal .icon{margin-top:8px;width:22px;height:22px}
+.event b{font-family:var(--font-h);font-weight:600;font-size:16px;line-height:1.3}
+.event small{display:block;color:var(--muted-fg);font-size:13px}
+
+/* facilities */
+.facs{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.fac{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/4;background:var(--primary-900);color:#fff;display:flex;align-items:flex-end;isolation:isolate}
+.fac img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .8s var(--ease)}
+.fac::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(7,32,30,.92));z-index:-1}
+.fac:hover img{transform:scale(1.08)}
+.fac-body{padding:20px}
+.fac-body .icon{color:#FCD34D;margin-bottom:8px}
+.fac-body b{display:block;font-family:var(--font-h);font-size:19px}
+.fac-body span{font-size:13.5px;color:#BFD9D5;display:inline-flex;align-items:center;gap:4px;margin-top:4px;opacity:.85}
+
+/* gallery horizontal */
+.glance{background:var(--primary-900);color:#fff;overflow:hidden}
+.glance .sec-h h2{color:#fff}
+.glance .sec-h p{color:#A9C8C3}
+.glance .eyebrow{color:var(--secondary)}
+.g-track{display:flex;gap:20px;padding-left:max(20px,calc((100vw - var(--container))/2));will-change:transform}
+.g-item{flex:none;width:clamp(260px,32vw,440px);aspect-ratio:4/3;border-radius:20px;overflow:hidden;background:#123f3c;position:relative}
+.g-item:nth-child(even){margin-top:56px}
+.g-item img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease),filter .5s}
+.g-item:hover img{transform:scale(1.06)}
+.glance-cta{margin-top:48px}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px}
+.c-card{padding:28px;border-radius:var(--r);background:var(--card);border:1px solid var(--border);box-shadow:var(--shadow);display:flex;flex-direction:column;gap:10px}
+.c-card .ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:var(--muted);color:var(--primary);margin-bottom:6px}
+.c-card h3{font-size:19px;color:var(--primary-900)}
+.c-card p,.c-card a.l{color:var(--muted-fg)}
+.c-card a.l:hover{color:var(--primary);text-decoration:underline}
+.cta-band{margin-top:28px;border-radius:28px;padding:clamp(32px,5vw,56px);background:linear-gradient(120deg,var(--primary) 0%,var(--primary-900) 100%);color:#fff;display:grid;grid-template-columns:1.1fr 1fr;gap:32px;align-items:center;position:relative;overflow:hidden}
+.cta-band h3{font-size:clamp(26px,3vw,36px)}
+.cta-band p{color:#CDE7E3;margin-top:10px}
+.nl{display:flex;gap:10px;flex-wrap:wrap}
+.nl label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.nl input{flex:1;min-width:200px;min-height:52px;padding:0 20px;border-radius:99px;border:1.5px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;font:inherit;font-size:16px}
+.nl input::placeholder{color:#A9C8C3}
+.nl input:focus{outline:none;border-color:#FCD34D;background:rgba(255,255,255,.14)}
+.nl-msg{font-size:14px;margin-top:10px;color:#FCD34D;min-height:1.4em}
+
+/* footer */
+footer{background:#07201E;color:#A9C8C3;padding:72px 0 28px;font-size:15px}
+.f-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:40px}
+footer h4{color:#fff;font-size:16px;margin-bottom:16px}
+footer ul{list-style:none;display:grid;gap:10px}
+footer a:hover{color:#FCD34D}
+.f-brand img{width:260px;height:auto;margin-bottom:20px}
+.social{display:flex;gap:10px;margin-top:18px}
+.social a{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.14);transition:background .2s,color .2s}
+.social a:hover{background:var(--accent);color:#1A1205;border-color:var(--accent)}
+.f-bot{border-top:1px solid rgba(255,255,255,.08);margin-top:48px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13.5px}
+.to-top{position:fixed;right:20px;bottom:20px;width:52px;height:52px;border-radius:50%;background:var(--primary);color:#fff;display:grid;place-items:center;box-shadow:var(--shadow);opacity:0;transform:translateY(16px);transition:opacity .3s,transform .3s var(--ease),background .2s;z-index:90}
+.to-top.show{opacity:1;transform:none}
+.to-top:hover{background:var(--accent);color:#1A1205}
+
+/* responsive */
+@media (max-width:1500px) and (min-width:1181px){.nav .btn-accent{display:none}}
+@media (max-width:1180px){
+  .menu,.nav .btn-accent{display:none}
+  .burger{display:inline-flex}
+  .facs{grid-template-columns:repeat(3,1fr)}
+}
+@media (max-width:900px){
+  .inspire,.welcome-grid,.split-2,.cta-band{grid-template-columns:1fr}
+  .portrait{margin-inline:auto}
+  .hero-stats{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:1fr}
+  .f-grid{grid-template-columns:1fr 1fr}
+  .slide-ctrl{display:none}
+}
+@media (max-width:600px){
+  .tb-left .hide-sm,.tb-right{display:none}
+  .brand img{width:200px}
+  .facs{grid-template-columns:repeat(2,1fr)}
+  .achievers{grid-template-columns:1fr 1fr}
+  .f-grid{grid-template-columns:1fr}
+  .g-item:nth-child(even){margin-top:0}
+  .portrait .tag{left:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.001ms!important;animation-iteration-count:1!important;transition-duration:.001ms!important;scroll-behavior:auto!important}
+  .ticker-track{animation:none;flex-wrap:wrap;white-space:normal;gap:12px 32px;padding-inline:20px}
+  .ticker-track [aria-hidden]{display:none}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" aria-hidden="true"></div>
+
+<!-- SVG sprite -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.1V12a10 10 0 1 1-5.9-9.1"/><path d="m22 4-10 10-3-3"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="6"/><path d="M15.5 13.4 17 22l-5-3-5 3 1.5-8.6"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5v15z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M12 10h.01M12 14h.01M16 10h.01M16 14h.01M8 10h.01M8 14h.01"/></symbol>
+    <symbol id="i-cog" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></symbol>
+    <symbol id="i-pick" viewBox="0 0 24 24"><path d="M14.5 12.5 4 23l-3-3L11.5 9.5"/><path d="M14 4c3.5 0 7 2 8 6-3-1-5.5-1-8 0-1-2.5-1-5 0-6z"/><path d="m9.5 7.5 7 7"/></symbol>
+    <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M9 3h6M10 3v7.4L4.6 19a2 2 0 0 0 1.7 3h11.4a2 2 0 0 0 1.7-3L14 10.4V3"/><path d="M7 16h10"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.9 1.9 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+    <symbol id="i-msg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+    <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.6a10 10 0 0 1 14 0M1.4 9a15 15 0 0 1 21.2 0M8.5 16.4a5 5 0 0 1 7 0M12 20h.01"/></symbol>
+    <symbol id="i-trophy" viewBox="0 0 24 24"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.7V17c0 .6-.5 1-1 1.2C7.9 18.8 7 20.2 7 22M14 14.7V17c0 .6.5 1 1 1.2 1.1.6 2 2 2 3.8"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2z"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+    <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+    <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.1-3.1a2 2 0 0 0-2.8 0L6 21"/></symbol>
+  </defs>
+</svg>
+
+<div class="topbar">
+  <div class="container">
+    <div class="tb-left">
+      <a href="tel:07172250540"><svg class="icon"><use href="#i-phone"/></svg>07172-250540</a>
+      <a href="tel:+919209441985" class="hide-sm"><svg class="icon"><use href="#i-phone"/></svg>9209441985</a>
+      <a href="https://bajajpolytechnic.com/contact-us/" class="hide-sm"><svg class="icon"><use href="#i-pin"/></svg>Balaji Ward, Chandrapur</a>
+    </div>
+    <div class="tb-right">
+      <span class="chip">NBA Accredited</span>
+      <span class="chip">AICTE · MSBTE</span>
+    </div>
+  </div>
+</div>
+
+<header class="site" id="top">
+  <div class="container nav">
+    <a href="#top" class="brand" aria-label="Bajaj Chandrapur Polytechnic home">
+      <img src="https://bajajpolytechnic.com/wp-content/uploads/2024/09/logo-3.png" alt="Bajaj Chandrapur Polytechnic logo" width="160" height="52">
+          </a>
+    <nav aria-label="Primary">
+      <ul class="menu" id="menu"></ul>
+    </nav>
+    <a href="https://bajajpolytechnic.com/admission/" class="btn btn-accent magnetic">Admission <svg class="icon arrow"><use href="#i-arrow"/></svg></a>
+    <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer" id="burger"><svg class="icon"><use href="#i-menu"/></svg></button>
+  </div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim" data-close></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-label="Menu">
+    <div class="drawer-h">
+      <img src="https://bajajpolytechnic.com/wp-content/uploads/2024/09/logo-3.png" alt="" style="width:200px;height:auto">
+      <button class="burger" style="display:inline-flex" aria-label="Close menu" data-close><svg class="icon"><use href="#i-x"/></svg></button>
+    </div>
+    <div id="drawer-menu"></div>
+    <a href="https://bajajpolytechnic.com/admission/" class="btn btn-accent" style="width:100%;margin-top:20px">Admission Enquiry</a>
+  </div>
+</div>
+
+<main id="main">
+  <!-- HERO -->
+  <section class="hero" aria-label="Welcome">
+    <div class="hero-slides" id="slides">
+      <img src="https://bajajpolytechnic.com/wp-content/uploads/2024/09/banner-a.jpg" alt="Bajaj Chandrapur Polytechnic campus" class="on">
+      <img src="https://bajajpolytechnic.com/wp-content/uploads/2024/09/Banner-b.jpg" alt="Students at Bajaj Chandrapur Polytechnic">
+    </div>
+    <div class="slide-ctrl">
+      <button id="prev" aria-label="Previous slide"><svg class="icon"><use href="#i-left"/></svg></button>
+      <button id="next" aria-label="Next slide"><svg class="icon"><use href="#i-right"/></svg></button>
+    </div>
+    <div class="container hero-inner">
+      <span class="eyebrow h-fade">Welcome to BCPC · Since 1985</span>
+      <h1 class="split" id="hero-title">Bajaj Chandrapur Polytechnic, <span class="hl">Chandrapur</span></h1>
+      <p class="lead h-fade">The flagship institute of Sarvodaya Mahila Mandal and the first premier institution in the Chandrapur &amp; Gadchiroli region with the coveted status of excellence in Technical Education.</p>
+      <div class="hero-cta h-fade">
+        <a href="https://bajajpolytechnic.com/admission/" class="btn btn-accent magnetic">Admission <svg class="icon arrow"><use href="#i-arrow"/></svg></a>
+        <a href="#departments" class="btn btn-ghost">Explore Departments</a>
+      </div>
+      <div class="hero-stats h-stats">
+        <div><b><span class="count" data-to="1985" data-plain>1985</span></b><span>Year of inception</span></div>
+        <div><b><span class="count" data-to="7">7</span></b><span>Departments</span></div>
+        <div><b><span class="count" data-to="10000">10000</span>+</b><span>Books in library</span></div>
+        <div><b>NBA</b><span>Accredited · AICTE approved</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker" aria-label="News and notices">
+    <div class="ticker-in">
+      <div class="ticker-label"><svg class="icon" style="width:16px;height:16px"><use href="#i-bell"/></svg>Notices</div>
+      <div class="ticker-track" id="ticker"></div>
+    </div>
+  </div>
+
+  <!-- INSPIRATION + VISION/MISSION -->
+  <section class="sec" aria-labelledby="vm-title">
+    <div class="container inspire">
+      <div class="portrait reveal-l">
+        <div class="ring" aria-hidden="true"></div>
+        <div class="frame"><img src="https://bajajpolytechnic.com/wp-content/uploads/2016/02/Our-Inspiration-250.jpg" alt="Smt. Yashodharaji Bajaj" loading="lazy"></div>
+        <div class="tag"><small>Our Inspiration</small><b>Smt. Yashodharaji Bajaj</b></div>
+      </div>
+      <div>
+        <span class="eyebrow dark reveal">Who we are</span>
+        <h2 id="vm-title" class="split reveal-split" style="font-size:clamp(30px,4.2vw,52px);color:var(--primary-900);margin:12px 0 28px;max-width:18ch">Our vision &amp; mission</h2>
+        <div class="vm">
+          <article class="vm-card reveal">
+            <h3><span class="ic"><svg class="icon"><use href="#i-eye"/></svg></span>Vision</h3>
+            <p class="quote">“To Enlighten The Nation Through Brilliant Cultured Technocrats Aiming Global Vision”</p>
+          </article>
+          <article class="vm-card reveal">
+            <h3><span class="ic"><svg class="icon"><use href="#i-target"/></svg></span>Mission</h3>
+            <ul>
+              <li><svg class="icon"><use href="#i-check"/></svg>To Enhance the Quality of Technical Education</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>To Equip Student with Technical Skill for global acceptance</li>
+              <li><svg class="icon"><use href="#i-check"/></svg>To Develop Cultured Technical Manpower empowering the nation</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WELCOME -->
+  <section class="sec welcome" aria-labelledby="welcome-title">
+    <div class="blob" aria-hidden="true"></div>
+    <div class="container">
+      <div class="sec-h">
+        <div>
+          <span class="eyebrow reveal">About BCPC</span>
+          <h2 id="welcome-title" class="split reveal-split">Welcome to Bajaj Chandrapur Polytechnic Chandrapur</h2>
+        </div>
+      </div>
+      <div class="welcome-grid">
+        <div class="welcome-text">
+          <p class="reveal">Bajaj Chandrapur Polytechnic Chandrapur is the flagship institute of Sarvodaya Mahila Mandal (SMM). It is the first premier Institution in Chandrapur &amp; Gadchiroli region, which has coveted status of excellence in Technical Education. Since its inception in the year 1985, it has continuously and successfully nurtured young Engineering professionals.</p>
+          <p class="reveal">Affiliated to Maharashtra State Board of Technical Education (MSBTE), conduct courses approved by the All India Council for Technical Education (AICTE), New Delhi and recognized by Govt. of Maharashtra. It fulfils all the norms and standards set by the AICTE as well as the Maharashtra State Board of Technical Education.</p>
+          <p class="reveal">At BCPC we cater the dreams of students desirous of pursuing technical education. It provides the best infrastructure facilities matched by an equally competent teaching faculty and a right academic ambience to make learning a delight full experience. To ensure quality education, the management is committed to render quality technical education &amp; is striving continually to improve its effectiveness by taking relevant measures.</p>
+          <div class="more" id="more"><div>
+            <p>To improve the effectiveness of technical education we have good Industry Institute Interaction for the training and placement, Industrial Visits, Guest Lectures &amp; technical seminars and Entrepreneurship Development Cell. Keeping in mind our vision that our institute will be a centre of excellence in Technical Education, our hard working Team of Faculties keep themselves updated with the fast changing technical knowledge and encourage students in the Sports and other Hobby areas. We have excellent laboratories, Library with over 10000 books and sports facilities for the overall development of our students.</p>
+            <p>We believe in nurturing the potential of the students, giving them exposure to the latest developments and enabling them to become competent and quality conscious engineers, the world class infrastructure and environment in the institutes reflects the meticulous care taken in maintaining high academicians. With the arrival of multinational enterprises in developing countries, the skilled manpower requirements in the organized industrial sector are being redefined. More stringent standards in technical education and training are being evolved. As a result a new breed of engineering professionals as per the international norms will be the immediate need in coming years.</p>
+          </div></div>
+          <button class="toggle-more" aria-expanded="false" aria-controls="more" id="toggle-more"><span>Read more</span><svg class="icon"><use href="#i-chev"/></svg></button>
+        </div>
+        <div class="badges">
+          <a class="badge reveal" href="https://bajajpolytechnic.com/industrial-meet/"><span class="ic"><svg class="icon"><use href="#i-award"/></svg></span><span><b>NBA Accredited</b><span>Quality assured programmes</span></span></a>
+          <a class="badge reveal" href="https://bajajpolytechnic.com/aicte-approval-letters/"><span class="ic"><svg class="icon"><use href="#i-shield"/></svg></span><span><b>AICTE Approved · MSBTE Affiliated</b><span>Recognized by Govt. of Maharashtra</span></span></a>
+          <a class="badge reveal" href="https://bajajpolytechnic.com/training-placement/"><span class="ic"><svg class="icon"><use href="#i-building"/></svg></span><span><b>Industry Institute Interaction</b><span>Training, placement &amp; industrial visits</span></span></a>
+          <a class="badge reveal" href="https://bajajpolytechnic.com/ed-cell/"><span class="ic"><svg class="icon"><use href="#i-zap"/></svg></span><span><b>Entrepreneurship Development Cell</b><span>Guest lectures &amp; technical seminars</span></span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPARTMENTS -->
+  <section class="sec" id="departments" aria-labelledby="dept-title">
+    <div class="container">
+      <div class="sec-h">
+        <div>
+          <span class="eyebrow dark reveal">Departments</span>
+          <h2 id="dept-title" class="split reveal-split">Programmes that build engineers</h2>
+        </div>
+        <p class="reveal">Diploma courses approved by AICTE, New Delhi and affiliated to MSBTE.</p>
+      </div>
+      <div class="depts" id="depts"></div>
+    </div>
+  </section>
+
+  <!-- ACHIEVERS + NEWS -->
+  <section class="sec" style="padding-top:0" aria-labelledby="news-title">
+    <div class="container">
+      <div class="split-2">
+        <div class="panel reveal">
+          <h3><svg class="icon"><use href="#i-trophy"/></svg>Our Achievers</h3>
+          <div class="achievers">
+            <div class="ach"><img src="https://bajajpolytechnic.com/wp-content/uploads/2024/09/Saniya-sheikh-460.jpg" alt="Achiever Saniya Sheikh" loading="lazy"></div>
+            <div class="ach"><img src="https://bajajpolytechnic.com/wp-content/uploads/2024/09/UPSC-460.jpg" alt="UPSC achiever from Bajaj Polytechnic" loading="lazy"></div>
+          </div>
+        </div>
+        <div class="panel reveal">
+          <h3 id="news-title"><svg class="icon"><use href="#i-bell"/></svg>News and Notices</h3>
+          <ul class="news-list" id="news"></ul>
+        </div>
+      </div>
+      <div class="sec-h" style="margin:72px 0 0">
+        <div>
+          <span class="eyebrow dark reveal">Upcoming Events</span>
+        </div>
+      </div>
+      <div class="events" id="events"></div>
+    </div>
+  </section>
+
+  <!-- FACILITIES -->
+  <section class="sec" style="padding-top:0" aria-labelledby="fac-title">
+    <div class="container">
+      <div class="sec-h">
+        <div>
+          <span class="eyebrow dark reveal">Facilities</span>
+          <h2 id="fac-title" class="split reveal-split">Everything students need to grow</h2>
+        </div>
+        <p class="reveal">Excellent laboratories, a library with over 10000 books and sports facilities for overall development.</p>
+      </div>
+      <div class="facs" id="facs"></div>
+    </div>
+  </section>
+
+  <!-- GLANCE -->
+  <section class="sec glance" id="glance" aria-labelledby="glance-title">
+    <div class="container sec-h">
+      <div>
+        <span class="eyebrow reveal">Gallery</span>
+        <h2 id="glance-title" class="split reveal-split">Bajaj Polytechnic at a glance</h2>
+      </div>
+      <p class="reveal">Campus life, events and moments from BCPC.</p>
+    </div>
+    <div class="g-pin">
+      <div class="g-track" id="gtrack"></div>
+    </div>
+    <div class="container glance-cta">
+      <a href="https://bajajpolytechnic.com/gallery-2/bcpc-at-a-glance/" class="btn btn-accent magnetic"><svg class="icon"><use href="#i-images"/></svg>View Gallery</a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec" id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="sec-h">
+        <div>
+          <span class="eyebrow dark reveal">Contact Us</span>
+          <h2 id="contact-title" class="split reveal-split">Visit, call or follow us</h2>
+        </div>
+      </div>
+      <div class="contact-grid">
+        <div class="c-card reveal">
+          <span class="ic"><svg class="icon"><use href="#i-pin"/></svg></span>
+          <h3>Bajaj Chandrapur Polytechnic</h3>
+          <p>Chandrapur Campus<br>Balaji Ward,<br>Chandrapur-442402 Maharashtra</p>
+        </div>
+        <div class="c-card reveal">
+          <span class="ic"><svg class="icon"><use href="#i-phone"/></svg></span>
+          <h3>Contact Numbers</h3>
+          <a class="l" href="tel:07172250540">07172-250540</a>
+          <a class="l" href="tel:+919209441985">9209441985</a>
+        </div>
+        <div class="c-card reveal">
+          <span class="ic"><svg class="icon"><use href="#i-fb"/></svg></span>
+          <h3>Follow Us</h3>
+          <a class="l" href="https://www.facebook.com/Bajaj-Chandrapur-Polytechnic-369901006532966/" target="_blank" rel="noopener">Facebook — Bajaj Chandrapur Polytechnic</a>
+          <a class="l" href="https://bajajpolytechnic.com/contact-us/">Contact page</a>
+        </div>
+      </div>
+
+      <div class="cta-band reveal">
+        <div>
+          <h3>Sign Up For Newsletter</h3>
+          <p>By subscribing to our mailing list you will always be update with the latest news from us.</p>
+        </div>
+        <form class="nl-wrap" id="nl" novalidate>
+          <div class="nl">
+            <label for="nl-email">Email address</label>
+            <input id="nl-email" type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+            <button class="btn btn-accent" type="submit">SUBMIT</button>
+          </div>
+          <p class="nl-msg" role="status" aria-live="polite" id="nl-msg"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="f-grid">
+      <div class="f-brand">
+        <img src="https://bajajpolytechnic.com/wp-content/uploads/2024/09/logo-3.png" alt="Bajaj Chandrapur Polytechnic">
+        <h4>About Us</h4>
+        <p>Bajaj Chandrapur Polytechnic Chandrapur is the flagship institute of Sarvodaya Mahila Mandal (SMM). It is the first premier Institution in Chandrapur &amp; Gadchiroli region, which has coveted status of excellence in Technical Education. Since its inception in the year 1985, it has continuously and successfully nurtured young Engineering professionals.</p>
+        <div class="social">
+          <a href="https://www.facebook.com/Bajaj-Chandrapur-Polytechnic-369901006532966/" target="_blank" rel="noopener" aria-label="Facebook"><svg class="icon"><use href="#i-fb"/></svg></a>
+          <a href="tel:07172250540" aria-label="Call 07172-250540"><svg class="icon"><use href="#i-phone"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Institute</h4>
+        <ul>
+          <li><a href="https://bajajpolytechnic.com/about-us/">About Us</a></li>
+          <li><a href="https://bajajpolytechnic.com/governance/">Governance</a></li>
+          <li><a href="https://bajajpolytechnic.com/governance/mandatory-disclosure/">Mandatory Disclosure</a></li>
+          <li><a href="https://bajajpolytechnic.com/aicte-approval-letters/">AICTE Approval</a></li>
+          <li><a href="https://bajajpolytechnic.com/audit-reports/">Audit Reports</a></li>
+          <li><a href="https://bajajpolytechnic.com/iste/">ISTE</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Students</h4>
+        <ul>
+          <li><a href="https://bajajpolytechnic.com/admission/">Admission</a></li>
+          <li><a href="https://bajajpolytechnic.com/training-placement/">Training &amp; Placement</a></li>
+          <li><a href="https://bajajpolytechnic.com/ed-cell/">ED Cell</a></li>
+          <li><a href="https://bajajpolytechnic.com/pride-of-bajaj-chandrapur-polytechnic/">Alumni</a></li>
+          <li><a href="https://bajajpolytechnic.com/grievance-redressal/">Student Grievance Redressal</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Chandrapur Campus, Balaji Ward, Chandrapur-442402 Maharashtra</li>
+          <li><a href="tel:07172250540">07172-250540</a></li>
+          <li><a href="tel:+919209441985">9209441985</a></li>
+          <li><a href="https://bajajpolytechnic.com/contact-us/">Contact Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="f-bot">
+      <span>Copyright 2016 All Right Reserved By Bajaj Polytechnic Chandrapur</span>
+      <span>Attrait Solutions</span>
+    </div>
+  </div>
+</footer>
+
+<a href="#top" class="to-top" id="toTop" aria-label="Back to top"><svg class="icon"><use href="#i-up"/></svg></a>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script>
+const B = 'https://bajajpolytechnic.com';
+const U = B + '/wp-content/uploads/';
+
+/* ---------- DATA (same as original site) ---------- */
+const NAV = [
+  {t:'About Us', c:[['About Us','/about-us/'],['Message From President','/about-us/message-from-president/'],['Message From Director','/about-us/message-from-ceo/'],['Principal’s Message','/about-us/principals-message/'],['Vice Principal Message','/vice-principal-message/']]},
+  {t:'Governance', c:[['Governance','/governance/'],['Board Of Management','/governance/board-of-management/'],['Administrative Staff','/governance/administrative-staff/'],['Committees','/governance/committees/'],['Mandatory Disclosure','/governance/mandatory-disclosure/'],['Bajaj Polytechnic Policies','/bajaj-chandrapur-polytechnic-policies/'],['AICTE Approval','/aicte-approval-letters/'],['Audit Reports','/audit-reports/']]},
+  {t:'Departments', c:[['Civil Engineering','/departments/civil-engineering/'],['Mechanical Engineering','/departments/mechanical-engineering/'],['Computer Engineering','/departments/computer-engineering-information-technology/'],['Mining & Mine Surveying','/departments/mining-mine-surveying/'],['Electrical Engineering','/departments/electrical-engineering/'],['Electronics & Telecommunication','/departments/industrial-electronics/'],['Science & Humanities','/departments/science-humanities/']]},
+  {t:'Admission', h:B+'/admission/'},
+  {t:'Facilities', c:[['Library','/library/'],['Infrastructure','/infrastructure/'],['Internet Facility','/internet-facility/'],['Sports','/sports/'],['Workshops','/workshops/']]},
+  {t:'Placement', c:[['Training & Placement','/training-placement/'],['ED Cell','/ed-cell/'],['Alumni','/pride-of-bajaj-chandrapur-polytechnic/']]},
+  {t:'Gallery', c:[['Gallery','/gallery-2/'],['Events','/gallery-2/events/'],['Media Speak','/gallery-2/media-speak/']]},
+  {t:'Grievance', c:[['Grievance','/grievance-redressal-2/'],['Student Grievance Redressal','/grievance-redressal/'],['Faculty Grievance Redressal','/faculty-grievance-redressal/'],['Parent Grievance Redressal','/parent-grievance-redressal/']]},
+  {t:'More', c:[['ISTE','/iste/'],['Alumni','/pride-of-bajaj-chandrapur-polytechnic/'],['Contact Us','/contact-us/']]}
+];
+const DEPTS = [
+  ['Civil Engineering','/departments/civil-engineering/','i-building'],
+  ['Mechanical Engineering','/departments/mechanical-engineering/','i-cog'],
+  ['Computer Engineering','/departments/computer-engineering-information-technology/','i-monitor'],
+  ['Mining & Mine Surveying','/departments/mining-mine-surveying/','i-pick'],
+  ['Electrical Engineering','/departments/electrical-engineering/','i-zap'],
+  ['Electronics & Telecommunication','/departments/industrial-electronics/','i-cpu'],
+  ['Science & Humanities','/departments/science-humanities/','i-flask']
+];
+const NEWS = [
+  ['E-Newsletter', B+'/?page_id=3600','i-mail'],
+  ['Testimonial', B+'/testimonials','i-msg'],
+  ['Academic Calendar 2026-27', B+'/institute-academic-calendar-2017-18/','i-cal'],
+  ['Excellent Results', B+'/excellent-result-summer-2018/','i-star'],
+  ['NBA Accredited', B+'/industrial-meet/','i-award']
+];
+const EVENTS = ['Ganpati Festival',"Teacher's Day",'Induction Program For Newly Admitted Students 2026-27','Ganpati Festival'];
+const FACS = [
+  ['Library','/library/','i-book','2016/03/Library-a-68x68.jpg'.replace('-68x68','')],
+  ['Infrastructure','/infrastructure/','i-building','2016/03/Drawing-Hall-a-68x68.jpg'.replace('-68x68','')],
+  ['Internet Facility','/internet-facility/','i-wifi','2024/09/05.jpg'],
+  ['Sports','/sports/','i-trophy','2024/09/08.jpg'],
+  ['Workshops','/workshops/','i-wrench','2024/09/11.jpg']
+];
+const GALLERY = ['01-1','02','03','04','05','06','07','08','09','10','11','12','13','14','15','16','17','18','19','20'].map(n=>U+'2024/09/'+n+'.jpg');
+
+/* ---------- RENDER ---------- */
+const svg = id => `<svg class="icon"><use href="#${id}"/></svg>`;
+const menu = document.getElementById('menu'), dm = document.getElementById('drawer-menu');
+NAV.forEach(n=>{
+  if(!n.c){
+    menu.insertAdjacentHTML('beforeend',`<li><a href="${n.h}">${n.t}</a></li>`);
+    dm.insertAdjacentHTML('beforeend',`<a class="solo" href="${n.h}">${n.t}</a>`);
+  } else {
+    const items = n.c.map(([t,h])=>`<li><a href="${B+h}">${t}</a></li>`).join('');
+    menu.insertAdjacentHTML('beforeend',`<li><button aria-haspopup="true">${n.t}<svg class="icon chev"><use href="#i-chev"/></svg></button><ul class="drop">${items}</ul></li>`);
+    dm.insertAdjacentHTML('beforeend',`<details><summary>${n.t}<svg class="icon chev"><use href="#i-chev"/></svg></summary>${n.c.map(([t,h])=>`<a href="${B+h}">${t}</a>`).join('')}</details>`);
+  }
+});
+document.getElementById('depts').innerHTML = DEPTS.map(([t,h,ic],i)=>`
+  <a class="dept" href="${B+h}"><span class="num" aria-hidden="true">0${i+1}</span>
+    <span class="ic">${svg(ic)}</span><h3>${t}</h3>
+    <p>Department of ${t}</p>
+    <span class="go">View department ${svg('i-arrow')}</span></a>`).join('');
+document.getElementById('news').innerHTML = NEWS.map(([t,h,ic])=>`<li><a href="${h}"><span class="ic">${svg(ic)}</span><b>${t}</b><span class="arrow">${svg('i-arrow')}</span></a></li>`).join('');
+document.getElementById('events').innerHTML = EVENTS.map(t=>`<div class="event"><span class="cal"><span>Event</span>${svg('i-cal')}</span><div><b>${t}</b><small>Upcoming event</small></div></div>`).join('');
+document.getElementById('facs').innerHTML = FACS.map(([t,h,ic,img])=>`<a class="fac" href="${B+h}"><img src="${U+img}" alt="" loading="lazy"><div class="fac-body">${svg(ic)}<b>${t}</b><span>Learn more ${svg('i-arrow')}</span></div></a>`).join('');
+document.getElementById('gtrack').innerHTML = GALLERY.map((s,i)=>`<figure class="g-item"><img src="${s}" alt="Bajaj Polytechnic campus photo ${i+1}" loading="lazy"></figure>`).join('');
+const tick = NEWS.map(([t,h])=>`<a href="${h}">${t}</a>`).join('') + EVENTS.map(t=>`<a href="#events">${t}</a>`).join('');
+document.getElementById('ticker').innerHTML = tick + `<span aria-hidden="true" style="display:contents">${tick.replaceAll('<a ','<a tabindex="-1" ')}</span>`;
+
+/* ---------- UI behaviour ---------- */
+const header = document.querySelector('header.site');
+const toTop = document.getElementById('toTop');
+let lastY = 0;
+function onScroll(y){
+  header.classList.toggle('scrolled', y > 10);
+  header.classList.toggle('hide', y > lastY && y > 400 && !document.querySelector('.menu li:focus-within'));
+  toTop.classList.toggle('show', y > 800);
+  lastY = y;
+}
+// drawer
+const drawer = document.getElementById('drawer'), burger = document.getElementById('burger');
+function setDrawer(open){
+  drawer.classList.toggle('open',open); drawer.setAttribute('aria-hidden',!open);
+  burger.setAttribute('aria-expanded',open);
+  document.body.style.overflow = open ? 'hidden' : '';
+  if(open) drawer.querySelector('[data-close].burger').focus(); else burger.focus();
+}
+burger.addEventListener('click',()=>setDrawer(true));
+drawer.querySelectorAll('[data-close]').forEach(el=>el.addEventListener('click',()=>setDrawer(false)));
+document.addEventListener('keydown',e=>{ if(e.key==='Escape' && drawer.classList.contains('open')) setDrawer(false); });
+
+// read more
+const tm = document.getElementById('toggle-more'), more = document.getElementById('more');
+tm.addEventListener('click',()=>{
+  const o = tm.getAttribute('aria-expanded')!=='true';
+  tm.setAttribute('aria-expanded',o); more.classList.toggle('open',o);
+  tm.querySelector('span').textContent = o ? 'Read less' : 'Read more';
+  setTimeout(()=>window.ScrollTrigger && ScrollTrigger.refresh(),650);
+});
+
+// hero slider
+const slides = [...document.querySelectorAll('#slides img')]; let si = 0, sTimer;
+function go(n){ slides[si].classList.remove('on'); si=(n+slides.length)%slides.length; void slides[si].offsetWidth; slides[si].classList.add('on'); }
+function auto(){ clearInterval(sTimer); sTimer=setInterval(()=>go(si+1),6500); }
+document.getElementById('next').onclick=()=>{go(si+1);auto()};
+document.getElementById('prev').onclick=()=>{go(si-1);auto()};
+
+// newsletter (front-end only)
+document.getElementById('nl').addEventListener('submit',e=>{
+  e.preventDefault();
+  const inp = document.getElementById('nl-email'), msg = document.getElementById('nl-msg');
+  if(!inp.checkValidity()){ msg.textContent='Please enter a valid email address.'; inp.focus(); return; }
+  msg.textContent='Thank you! You are subscribed to our newsletter.'; inp.value='';
+});
+
+/* ---------- MOTION ---------- */
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!reduce) auto();
+
+if(!window.gsap || reduce){
+  addEventListener('scroll',()=>onScroll(scrollY),{passive:true});
+} else {
+  gsap.registerPlugin(ScrollTrigger);
+
+  // smooth scroll
+  let lenis = null;
+  if(window.Lenis){
+    lenis = window.lenis = new Lenis({duration:1.1, easing:t=>Math.min(1,1.001-Math.pow(2,-10*t))});
+    lenis.on('scroll',e=>{ScrollTrigger.update(); onScroll(e.scroll)});
+    gsap.ticker.add(t=>lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+      const id=a.getAttribute('href'); if(id.length<2 && id!=='#') return;
+      const el = id==='#top'||id==='#' ? 0 : document.querySelector(id); if(el===null) return;
+      e.preventDefault(); lenis.scrollTo(el,{offset:-80});
+    }));
+  } else addEventListener('scroll',()=>onScroll(scrollY),{passive:true});
+
+  // progress bar
+  gsap.to('.progress',{scaleX:1,ease:'none',scrollTrigger:{start:0,end:'max',scrub:.3}});
+
+  // split headings into words
+  document.querySelectorAll('.split').forEach(el=>{
+    const walk = node => {
+      [...node.childNodes].forEach(n=>{
+        if(n.nodeType===3){
+          const frag=document.createDocumentFragment();
+          n.textContent.split(/(\s+)/).forEach(p=>{
+            if(!p) return;
+            if(/^\s+$/.test(p)){frag.append(' ');return;}
+            const w=document.createElement('span');w.className='w';
+            const i=document.createElement('span');i.textContent=p;w.append(i);frag.append(w);
+          });
+          n.replaceWith(frag);
+        } else if(n.nodeType===1) walk(n);
+      });
+    };
+    el.setAttribute('aria-label',el.textContent.trim()); walk(el);
+    [...el.querySelectorAll('.w')].forEach(w=>w.setAttribute('aria-hidden','true'));
+  });
+
+  // hero intro
+  const tl = gsap.timeline({defaults:{ease:'expo.out'}});
+  tl.from('.hero-slides',{scale:1.15,duration:2.2,ease:'power3.out'},0)
+    .from('.hero .eyebrow',{y:20,opacity:0,duration:.8},.2)
+    .from('#hero-title .w>span',{yPercent:110,rotate:4,duration:1.1,stagger:.07},.3)
+    .from('.hero .lead',{y:24,opacity:0,duration:.9},.8)
+    .from('.hero-cta>*',{y:20,opacity:0,duration:.8,stagger:.1},.95)
+    .from('.hero-stats>div',{y:30,opacity:0,duration:.9,stagger:.08},1.1)
+    .from('header.site',{y:-30,opacity:0,duration:.8},0);
+
+  // hero parallax
+  gsap.to('.hero-inner',{yPercent:-12,opacity:.3,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+  // counters
+  document.querySelectorAll('.count').forEach(c=>{
+    const to=+c.dataset.to, plain=c.hasAttribute('data-plain'), o={v:plain?to-40:0};
+    gsap.to(o,{v:to,duration:2.2,ease:'power2.out',delay:1.3,onUpdate:()=>c.textContent=plain?Math.round(o.v):Math.round(o.v).toLocaleString('en-IN')});
+  });
+
+  // section heading word reveals
+  gsap.utils.toArray('.reveal-split').forEach(h=>{
+    gsap.from(h.querySelectorAll('.w>span'),{yPercent:110,duration:1,ease:'expo.out',stagger:.05,scrollTrigger:{trigger:h,start:'top 85%'}});
+  });
+  // generic reveals (batched)
+  gsap.set('.reveal',{y:36,opacity:0});
+  ScrollTrigger.batch('.reveal',{start:'top 88%',onEnter:els=>gsap.to(els,{y:0,opacity:1,duration:.9,ease:'expo.out',stagger:.1,overwrite:true})});
+  gsap.from('.reveal-l',{x:-60,opacity:0,duration:1.2,ease:'expo.out',scrollTrigger:{trigger:'.reveal-l',start:'top 80%'}});
+  gsap.from('.portrait .tag',{y:30,opacity:0,duration:.9,ease:'back.out(1.6)',scrollTrigger:{trigger:'.portrait',start:'top 70%'}});
+  gsap.to('.portrait .ring',{rotate:360,duration:30,ease:'none',repeat:-1});
+  gsap.to('.portrait img',{yPercent:-8,scale:1.08,ease:'none',scrollTrigger:{trigger:'.portrait',scrub:true}});
+  gsap.to('.welcome .blob',{y:200,x:-80,ease:'none',scrollTrigger:{trigger:'.welcome',scrub:true}});
+
+  // stagger grids (skill preset: Stagger List)
+  [['.dept','#depts'],['.event','#events'],['.fac','#facs'],['.news-list li','#news']].forEach(([s,t])=>{
+    gsap.from(s,{opacity:0,scale:.92,y:24,duration:.6,ease:'back.out(1.4)',stagger:{each:.07,grid:'auto'},scrollTrigger:{trigger:t,start:'top 85%'}});
+  });
+
+  // gallery horizontal pin (desktop) / simple scroll (mobile)
+  const mm = gsap.matchMedia();
+  mm.add('(min-width: 901px)',()=>{
+    const track=document.getElementById('gtrack');
+    const dist=()=>track.scrollWidth - innerWidth + 40;
+    gsap.to(track,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'.g-pin',start:'center center',end:()=>'+='+dist(),pin:'#glance',scrub:1,invalidateOnRefresh:true,anticipatePin:1}});
+    gsap.utils.toArray('.g-item img').forEach(img=>gsap.fromTo(img,{scale:1.25},{scale:1,ease:'none',scrollTrigger:{trigger:'.g-pin',start:'center center',end:()=>'+='+dist(),scrub:true}}));
+  });
+  mm.add('(max-width: 900px)',()=>{
+    const track=document.getElementById('gtrack');
+    track.style.overflowX='auto'; track.style.scrollSnapType='x mandatory'; track.style.paddingRight='20px';
+    track.querySelectorAll('.g-item').forEach(g=>g.style.scrollSnapAlign='start');
+  });
+
+  // magnetic buttons
+  if(matchMedia('(hover:hover)').matches){
+    document.querySelectorAll('.magnetic').forEach(b=>{
+      const xTo=gsap.quickTo(b,'x',{duration:.5,ease:'elastic.out(1,.4)'}), yTo=gsap.quickTo(b,'y',{duration:.5,ease:'elastic.out(1,.4)'});
+      b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();xTo((e.clientX-r.left-r.width/2)*.25);yTo((e.clientY-r.top-r.height/2)*.35)});
+      b.addEventListener('mouseleave',()=>{xTo(0);yTo(0)});
+    });
+    // dept tilt
+    document.querySelectorAll('.dept').forEach(c=>{
+      c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect();gsap.to(c,{rotateX:-(e.clientY-r.top-r.height/2)/r.height*6,rotateY:(e.clientX-r.left-r.width/2)/r.width*6,transformPerspective:800,duration:.4})});
+      c.addEventListener('mouseleave',()=>gsap.to(c,{rotateX:0,rotateY:0,duration:.6,ease:'expo.out'}));
+    });
+  }
+  addEventListener('load',()=>ScrollTrigger.refresh());
+}
+</script>
+</body>
+</html>
