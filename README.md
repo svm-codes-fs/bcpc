@@ -24,6 +24,7 @@ A modern redesign of the website of **Bajaj Chandrapur Polytechnic, Chandrapur**
 | `assets/site.css`, `assets/pages.css` | Shared styles: design tokens, layout, components |
 | `assets/site.js`, `assets/home.js` | Shared behaviour and motion; homepage-only animations |
 | `assets/img/` | Photos, in the original year/month folders |
+| `assets/icons/` | Favicon and home-screen icon, cut from the college emblem |
 | `build.py` | Builds every page from one template |
 | `_source/` | Page content, the homepage body, the icon sprite and the photo import script |
 

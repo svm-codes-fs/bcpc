@@ -263,6 +263,9 @@ def shell(rel, cur_path, title, description, main, scripts=''):
 <meta name="theme-color" content="#0B3B38">
 <meta name="robots" content="noindex, nofollow">
 <meta name="author" content="Shivam Raj">
+<link rel="icon" href="{asset(rel, 'icons/favicon.ico')}" sizes="16x16 32x32 48x48">
+<link rel="icon" type="image/png" sizes="32x32" href="{asset(rel, 'icons/favicon-32.png')}">
+<link rel="apple-touch-icon" href="{asset(rel, 'icons/apple-touch-icon.png')}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
