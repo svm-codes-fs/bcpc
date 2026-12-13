@@ -377,7 +377,6 @@ def shell(rel, cur_path, title, description, main, scripts=''):
     </div>
     <div class="f-bot">
       <span>Copyright 2016 All Right Reserved By Bajaj Polytechnic Chandrapur</span>
-      <span>Original website by Attrait Solutions</span>
     </div>
   </div>
 </footer>
